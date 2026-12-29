@@ -1,0 +1,8 @@
+Upload fact_item_raw_descriptions_for_extraction.csv manually first.
+
+
+This file has messy vendor product descriptions in the raw_vendor_text column, and a
+built-in answer key in true_color, true_size, true_material. For every row, extract
+color, size, and material as JSON: {"color": "<string or null>", "size": "<string or
+null>", "material": "<string or null>"}. If an attribute is not mentioned or unclear,
+use null, do not guess.

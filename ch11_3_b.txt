@@ -1,0 +1,6 @@
+Here is a markdown trade-off table for one SKU: at 0% off, 22.1 weeks to clear
+remaining stock, margin/unit $ 0.82. At 30% off, 14.6 weeks to clear,
+margin/unit $ 0.15. At 40% off, 13.1 weeks to clear, margin/unit goes
+NEGATIVE (-$ 0.07). Recommend which markdown depth to apply right now, and
+explain why going one step deeper than your recommendation would be a mistake
+even though it clears inventory faster.

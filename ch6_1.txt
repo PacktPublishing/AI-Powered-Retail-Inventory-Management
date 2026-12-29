@@ -1,0 +1,10 @@
+Explain, for a retail demand planner with no ML background, the difference
+between:
+1. Classical statistical forecasting (moving average, exponential smoothing / Holt-Winters)
+2. Machine learning forecasting models (gradient boosting on lagged features, etc.)
+3. Time series foundation models (pretrained, zero-shot models like Chronos or TimeGPT)
+
+For each, give: the minimum data/history it needs to work, one Brightway
+Superstores example where it's the right tool, and its biggest practical weakness.
+End with one sentence on when a foundation model's "zero-shot, no training
+required" advantage actually matters in practice.

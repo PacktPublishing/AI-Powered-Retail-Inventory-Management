@@ -1,0 +1,10 @@
+Describe a six-layer architecture for an AI-powered retail inventory system:
+Data Layer (POS, stock ledger, PO, item master — Chapter 5), AI Layer
+(forecasting, extraction, explanation — Chapters 6-9), Decision Engine (the
+optimizer/solver — Chapter 9.4), Workflow Layer (n8n-style automation —
+Chapter 16), Approval Layer (the Escalation Matrix's tiers — Chapter 4.3), and
+Execution Layer (the actual system that places the order / applies the
+markdown / ships the transfer). For each layer, name one Brightway example
+already covered in this course, and one failure mode specific to that layer
+(e.g. the Data Layer failing if launch_date isn't checked before an aggregate
+calculation — Chapters 2, 8, 9's real recurring bug).

@@ -1,0 +1,16 @@
+{
+  "name": "Monthly Supplier Delay Alert",
+  "nodes": [
+    {"name": "Monthly trigger", "type": "n8n-nodes-base.cron"},
+    {"name": "Read supplier scorecard", "type": "n8n-nodes-base.spreadsheetFile"},
+    {"name": "Calculate delay_days vs stated lead time", "type": "n8n-nodes-base.function"},
+    {"name": "Filter: delay > 20% of stated lead time", "type": "n8n-nodes-base.filter"},
+    {"name": "Notify Procurement", "type": "n8n-nodes-base.slack"}
+  ]
+}
+12 of 80 suppliers are running more than 20% over their stated lead time this
+month, the worst at 37.4 actual days vs. a stated 30. Per our Safety Stock &
+Service Level Policy, reorder points should be recalculated using actual
+lead-time performance when it drifts like this, not left on the stated
+figure. Draft the alert message to Procurement that both flags the delay AND
+states the specific policy action required, so this doesn't just sit as an FYI.

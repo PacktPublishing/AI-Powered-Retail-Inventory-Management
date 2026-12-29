@@ -1,0 +1,12 @@
+Given this store-SKU situation: on-hand 17 units (well below reorder point), reorder point 148.1 units, average daily demand 9.81 units, supplier lead time 14 days, this SKU's ABC class is A.
+
+Recommend an order quantity (order up to the max stock level of 280.9, rounded
+up to the nearest case pack of 12). Then classify this recommendation into
+Tier 1 (auto-execute), Tier 2 (human approves), or Tier 3 (manager escalation)
+using these rules: Tier 1 = routine order within budget/MOQ/capacity; Tier 2 =
+order value exceeds 150% of trailing 4-week average for this supplier; Tier 3
+= affects more than 20 stores at once or is a disruption response. State which
+tier applies and why, in one sentence.
+
+Respond ONLY in this JSON shape:
+{"recommended_order_qty": <number>, "tier": "<1|2|3>", "reason": "<one sentence>"}

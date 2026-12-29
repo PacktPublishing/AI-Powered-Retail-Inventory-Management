@@ -1,0 +1,11 @@
+A retailer wants to decide how much of each SKU to order, given demand
+forecasts, safety stock targets, supplier MOQs, a shared truck capacity
+constraint, and a fixed weekly budget. Explain, for a planner with no
+operations research background: why this is fundamentally a CONSTRAINED
+OPTIMIZATION problem that needs a solver (not an LLM) to actually calculate
+the numbers, and what role remains for GenAI once the solver has produced an
+answer (explaining trade-offs, answering "what if" questions, drafting the
+justification for a manager, flagging when the solver's answer conflicts with
+something only a human would know). Be explicit that asking an LLM to "just
+calculate the optimal order quantities" for more than a couple of SKUs is the
+wrong tool for the job.

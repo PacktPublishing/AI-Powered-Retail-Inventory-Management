@@ -1,0 +1,5 @@
+A store has 0 units on hand, sells an average of 12.64 units/day, and its
+supplier lead time is 14 days. Assume ZERO safety stock for this calculation
+(I will add that separately). Show your formula step by step, using only the
+numbers I gave you, and flag explicitly if you had to assume anything I didn't
+state.

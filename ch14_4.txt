@@ -1,0 +1,10 @@
+Write a 150-word leadership brief on this supplier disruption, using ONLY
+these confirmed numbers: 20 SKUs affected, sourced from one supplier that has
+gone fully dark for an unknown duration (frozen since 2025-03-03). Network-
+wide: $586,022 in margin at risk, 100 stores affected, 23,534 total
+stockout store-days. 15 of the 20 SKUs have no backup supplier currently on
+file. The worst single store-SKU combo didn't stock out until 26 days into
+the disruption, meaning the response window was real, not instantaneous. Do
+not invent a resumption date or any number not given here — if leadership
+will ask about resumption timing, say plainly that it is still unknown rather
+than guessing.

@@ -1,0 +1,9 @@
+I clustered 100 stores into 5 groups using their actual category sales mix 
+(share of units sold by category) plus store size. Cluster 0 (64 stores, avg 28,860 sqft) 
+and Cluster 2 (25 stores, avg 10,176 sqft) mix stores from five and four existing 
+format labels respectively, size dominates those two groups. Clusters 1, 3, and 4 
+(5, 3, and 3 stores) are all drawn exclusively from the Tier3-Compact format, same size 
+tier, yet still split three ways by the algorithm. For clusters 1, 3, and 4, suggest a 
+short descriptive name each based on what a differing category mix within the same 
+small-footprint format would typically imply about that group of stores' customer base, 
+and suggest one assortment decision that might differ between them.

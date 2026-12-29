@@ -1,0 +1,12 @@
+Here is this week's assortment snapshot for Store ST0042:
+
+sku_id      abc_class   on_hand_system   min_stock_units   max_stock_units   case_pack
+SKU000038   A           100.2            125.3             214.0             12
+SKU000031   B           3.0              70.1              119.8             24
+SKU000077   C           0.5              13.3              22.4              8
+SKU000064   A           142.0            87.9              149.7             12
+SKU000076   B           47.4             42.9              77.5              4
+SKU000034   C           9.3              8.7               14.9              12
+
+Which SKUs need a reorder today, and which tier of the escalation matrix does
+each fall into?

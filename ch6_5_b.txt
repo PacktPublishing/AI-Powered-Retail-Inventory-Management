@@ -1,0 +1,8 @@
+A SKU's actual sales on 2025-12-27 (1,351 units) came in roughly 2.6x its
+trailing 7-day average (around 520 units). I've confirmed from the calendar
+data that: (1) this date falls inside the Christmas_NewYear festival window,
+(2) it's a Saturday, and (3) there was NO promotion running on this SKU's
+category at the time. Using ONLY these three confirmed facts, write a
+2-sentence exception note for a planner reviewing this forecast miss — do not
+invent additional causes (no mention of promotions, competitor activity, or
+anything not confirmed above).

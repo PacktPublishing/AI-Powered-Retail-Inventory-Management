@@ -1,0 +1,8 @@
+
+Explain EOQ, reorder point, and safety stock to a store operations manager with no statistics
+background, using this real example: SKU with daily demand 9.81 units (std dev 7.17, computed
+from 3 years of actual sales), lead time 14 days, calculated EOQ of 6,240 units, safety stock
+of 74.6 units, reorder point of 212.0 units. Use an analogy (not statistics jargon) for why
+safety stock isn't just "a buffer I feel comfortable with" but a number driven by demand
+variability and lead-time risk. Also explain, in one sentence, why this might differ from a reorder point already
+stored in the system (148.1), without assuming the stored number is wrong.

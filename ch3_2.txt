@@ -1,0 +1,8 @@
+I run inventory planning for a retail chain. Create a simple 4-level data
+sensitivity checklist (e.g. Public / Internal / Confidential / Restricted) for
+these data types: aggregate sales totals, store-level daily sales, individual
+supplier pricing/contract terms, customer return reason text with personally
+identifiable details. For each level, state whether it's generally safe to
+paste into a personal/consumer AI chat account versus requiring an enterprise
+plan with a data-processing agreement.
+

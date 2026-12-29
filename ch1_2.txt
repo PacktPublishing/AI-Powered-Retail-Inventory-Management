@@ -1,0 +1,9 @@
+Explain, for a retail inventory planning audience with no ML background, the difference between:
+1. Classical statistical forecasting (moving average, exponential smoothing)
+2. Machine learning forecasting models
+3. Optimization (solvers that calculate the "best" order quantity given constraints)
+4. Generative AI (LLMs)
+
+For each, give: what question it answers, one Brightway Superstores example, and what it CANNOT do
+on its own. End with one sentence on how GenAI's real value is in explaining, checking, and
+orchestrating the other three — not replacing them.

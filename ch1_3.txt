@@ -1,0 +1,8 @@
+Define three maturity levels of AI usage in retail inventory planning: "Chat" (a human asks
+one-off questions), "Assistant" (AI works inside a workflow but a human triggers and reviews
+each step), and "Agent" (AI monitors, decides, and acts within defined guardrails, with human
+approval only at checkpoints).
+
+For each level, give a concrete Brightway Superstores example using: (a) a reorder decision, (b) a
+markdown decision, (c) a supplier delay response. Present as a table: Level | Reorder example |
+Markdown example | Supplier-delay example | What a human must still do at this level.

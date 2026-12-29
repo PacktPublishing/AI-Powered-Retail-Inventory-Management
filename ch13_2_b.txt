@@ -1,0 +1,7 @@
+Our Cycle Count SOP calls for A-class SKUs to be counted monthly, B-class
+quarterly, and C-class twice yearly. Actual practice shows all three classes
+being counted at roughly the same quarterly cadence, meaning A-class SKUs are
+counted at about 6% of the policy's required frequency. Given limited store
+labor hours for counting, draft a phased plan to close this gap over 2
+quarters — prioritizing which stores or categories to bring into compliance
+first, and what to (temporarily) deprioritize to make room for it.

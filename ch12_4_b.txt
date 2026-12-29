@@ -1,0 +1,6 @@
+Extract every line item from this invoice as JSON: a list of {"sku_or_item":
+str, "quantity": number, "unit_rate": number, "line_amount": number}, plus the
+stated total. Then independently recompute the total from the line items and
+flag if it disagrees with the stated total by more than a rounding difference.
+
+Invoice text: "{raw_invoice_text}"

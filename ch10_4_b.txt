@@ -1,0 +1,7 @@
+A customer places a Buy-Online-Pickup-In-Store order for a SKU showing 3 units
+on hand at their chosen store in the system. Physically, cycle counts have
+shown this store's system and physical inventory can diverge. List, in order
+of priority, the checks the fulfillment workflow should run before confirming
+the pickup order to the customer, and state which of these checks should
+block the order automatically vs. just flag it for a human associate to
+verify in person.

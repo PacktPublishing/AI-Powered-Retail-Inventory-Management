@@ -1,0 +1,289 @@
+promo_id,category,store_cluster,start_date,end_date,mechanic,discount_pct,expected_lift_factor,festival
+PROMO00001,Grocery-Staples,All,2023-02-01,2023-02-09,Flat % Off,20,1.97,
+PROMO00002,Grocery-Staples,Tier2-Mall,2023-03-18,2023-03-27,Clearance Push,40,1.57,
+PROMO00003,Grocery-Staples,Tier2-Mall,2023-05-19,2023-05-24,Bundle Deal,15,2.07,
+PROMO00004,Grocery-Staples,All,2023-06-10,2023-06-18,Buy1Get1,30,1.47,
+PROMO00005,Grocery-Staples,Metro-Flagship,2024-03-11,2024-03-19,Bundle Deal,10,2.46,
+PROMO00006,Grocery-Staples,Tier2-Standalone,2024-06-09,2024-06-14,Bundle Deal,20,1.56,
+PROMO00007,Grocery-Staples,Tier2-Standalone,2024-06-22,2024-06-28,Clearance Push,10,1.56,
+PROMO00008,Grocery-Staples,Metro-Standard,2024-08-14,2024-08-20,Buy1Get1,30,2.21,
+PROMO00009,Grocery-Staples,Tier3-Compact,2024-08-18,2024-08-26,Buy1Get1,10,2.6,
+PROMO00010,Grocery-Staples,All,2024-09-28,2024-10-01,Bundle Deal,10,1.34,
+PROMO00011,Grocery-Staples,Tier2-Mall,2024-10-11,2024-10-15,Clearance Push,15,1.71,
+PROMO00012,Grocery-Staples,Tier2-Standalone,2025-02-08,2025-02-13,Flat % Off,10,2.39,
+PROMO00013,Grocery-Staples,Tier2-Standalone,2025-05-08,2025-05-11,Bundle Deal,25,1.55,
+PROMO00014,Grocery-Staples,Tier2-Mall,2025-10-05,2025-10-14,Flat % Off,30,1.34,
+PROMO00015,Grocery-Snacks,Tier3-Compact,2023-01-20,2023-01-29,Festive Combo,10,1.83,
+PROMO00016,Grocery-Snacks,All,2023-04-11,2023-04-20,Buy1Get1,25,2.01,
+PROMO00017,Grocery-Snacks,All,2023-07-24,2023-07-27,Festive Combo,25,2.51,
+PROMO00018,Grocery-Snacks,All,2023-11-08,2023-11-14,Flat % Off,10,1.88,
+PROMO00019,Grocery-Snacks,All,2023-11-13,2023-11-19,Festive Combo,25,1.35,
+PROMO00020,Grocery-Snacks,Tier2-Standalone,2024-01-25,2024-01-28,Buy1Get1,40,1.49,
+PROMO00021,Grocery-Snacks,Metro-Flagship,2024-06-19,2024-06-28,Buy1Get1,10,2.43,
+PROMO00022,Grocery-Snacks,Tier2-Standalone,2024-07-21,2024-07-26,Festive Combo,15,1.4,
+PROMO00023,Grocery-Snacks,Tier2-Standalone,2024-12-12,2024-12-16,Festive Combo,10,1.45,
+PROMO00024,Grocery-Snacks,All,2025-01-03,2025-01-11,Bundle Deal,15,2.14,
+PROMO00025,Grocery-Snacks,Tier2-Standalone,2025-01-22,2025-01-25,Buy1Get1,15,1.81,
+PROMO00026,Grocery-Snacks,Tier3-Compact,2025-02-27,2025-03-02,Clearance Push,10,2.03,
+PROMO00027,Grocery-Snacks,All,2025-05-14,2025-05-21,Clearance Push,25,1.39,
+PROMO00028,Grocery-Snacks,All,2025-07-16,2025-07-24,Clearance Push,10,1.9,
+PROMO00029,Grocery-Snacks,All,2025-10-14,2025-10-22,Flat % Off,25,2.35,
+PROMO00030,Grocery-Snacks,Metro-Flagship,2025-10-27,2025-11-04,Festive Combo,25,1.62,
+PROMO00031,Beverages,Tier2-Mall,2023-02-06,2023-02-12,Festive Combo,15,2.57,
+PROMO00032,Beverages,Metro-Flagship,2023-02-08,2023-02-12,Flat % Off,20,1.34,
+PROMO00033,Beverages,All,2023-05-29,2023-06-04,Flat % Off,25,2.13,
+PROMO00034,Beverages,All,2023-09-18,2023-09-25,Clearance Push,15,2.14,
+PROMO00035,Beverages,All,2023-11-06,2023-11-15,Buy1Get1,15,1.5,
+PROMO00036,Beverages,All,2023-11-16,2023-11-23,Clearance Push,25,2.03,
+PROMO00037,Beverages,Metro-Standard,2024-02-25,2024-02-28,Festive Combo,20,1.38,
+PROMO00038,Beverages,All,2024-06-21,2024-06-25,Bundle Deal,25,2.34,
+PROMO00039,Beverages,All,2024-08-02,2024-08-08,Bundle Deal,10,2.44,
+PROMO00040,Beverages,Tier3-Compact,2024-09-11,2024-09-19,Buy1Get1,20,1.89,
+PROMO00041,Beverages,All,2024-10-16,2024-10-21,Bundle Deal,10,2.1,
+PROMO00042,Beverages,Tier2-Mall,2024-10-18,2024-10-22,Bundle Deal,15,1.47,
+PROMO00043,Beverages,All,2024-12-30,2025-01-07,Bundle Deal,10,1.31,
+PROMO00044,Beverages,Metro-Standard,2025-05-14,2025-05-23,Flat % Off,40,1.36,
+PROMO00045,Personal-Care,Tier3-Compact,2023-02-28,2023-03-08,Bundle Deal,10,1.59,
+PROMO00046,Personal-Care,All,2023-03-30,2023-04-07,Buy1Get1,20,1.34,
+PROMO00047,Personal-Care,Metro-Standard,2023-05-10,2023-05-17,Flat % Off,30,2.49,
+PROMO00048,Personal-Care,All,2023-05-24,2023-05-28,Buy1Get1,30,1.83,
+PROMO00049,Personal-Care,Metro-Standard,2023-06-16,2023-06-25,Festive Combo,10,2.05,
+PROMO00050,Personal-Care,All,2023-08-12,2023-08-21,Flat % Off,25,2.49,
+PROMO00051,Personal-Care,Tier3-Compact,2023-10-05,2023-10-11,Bundle Deal,30,2.43,
+PROMO00052,Personal-Care,Tier2-Mall,2023-11-09,2023-11-16,Clearance Push,20,1.79,
+PROMO00053,Personal-Care,Metro-Flagship,2023-11-22,2023-11-27,Flat % Off,25,1.72,
+PROMO00054,Personal-Care,Tier2-Mall,2024-03-27,2024-04-01,Festive Combo,15,2.56,
+PROMO00055,Personal-Care,Tier2-Mall,2024-07-29,2024-08-07,Flat % Off,10,2.52,
+PROMO00056,Personal-Care,Metro-Flagship,2024-08-10,2024-08-17,Bundle Deal,10,2.07,
+PROMO00057,Personal-Care,Tier2-Standalone,2025-02-11,2025-02-17,Buy1Get1,10,1.81,
+PROMO00058,Personal-Care,Tier2-Mall,2025-04-30,2025-05-08,Bundle Deal,30,2.49,
+PROMO00059,Personal-Care,All,2025-07-15,2025-07-20,Clearance Push,15,1.98,
+PROMO00060,Personal-Care,Metro-Standard,2025-08-17,2025-08-24,Buy1Get1,10,2.34,
+PROMO00061,Personal-Care,Tier3-Compact,2025-09-26,2025-10-05,Buy1Get1,15,2.23,
+PROMO00062,Personal-Care,Metro-Standard,2025-11-28,2025-12-04,Bundle Deal,20,1.51,
+PROMO00063,Home-Care,Tier2-Mall,2023-01-13,2023-01-20,Flat % Off,10,1.8,
+PROMO00064,Home-Care,Metro-Standard,2023-01-20,2023-01-25,Buy1Get1,10,2.02,
+PROMO00065,Home-Care,All,2023-01-23,2023-01-28,Festive Combo,40,1.76,
+PROMO00066,Home-Care,Metro-Standard,2023-01-30,2023-02-07,Festive Combo,10,2.46,
+PROMO00067,Home-Care,All,2023-09-27,2023-10-06,Festive Combo,25,2.49,
+PROMO00068,Home-Care,Tier3-Compact,2024-01-10,2024-01-18,Flat % Off,10,1.84,
+PROMO00069,Home-Care,Metro-Standard,2024-03-25,2024-04-03,Festive Combo,20,2.29,
+PROMO00070,Home-Care,All,2024-07-25,2024-08-01,Flat % Off,10,1.62,
+PROMO00071,Home-Care,All,2024-09-28,2024-10-03,Festive Combo,15,1.68,
+PROMO00072,Home-Care,Metro-Flagship,2024-10-13,2024-10-18,Clearance Push,10,1.62,
+PROMO00073,Home-Care,All,2025-02-08,2025-02-14,Flat % Off,10,2.57,
+PROMO00074,Home-Care,Metro-Flagship,2025-03-03,2025-03-10,Buy1Get1,20,1.7,
+PROMO00075,Home-Care,Tier3-Compact,2025-05-01,2025-05-10,Buy1Get1,15,1.33,
+PROMO00076,Home-Care,All,2025-05-27,2025-05-31,Buy1Get1,15,1.65,
+PROMO00077,Home-Care,All,2025-07-23,2025-07-27,Festive Combo,15,1.79,
+PROMO00078,Home-Care,All,2025-11-22,2025-11-30,Festive Combo,20,1.53,
+PROMO00079,Home-Care,All,2025-11-29,2025-12-06,Flat % Off,25,2.47,
+PROMO00080,Apparel-Men,Metro-Standard,2023-02-12,2023-02-19,Buy1Get1,30,1.81,
+PROMO00081,Apparel-Men,Tier3-Compact,2023-04-01,2023-04-09,Clearance Push,15,1.97,
+PROMO00082,Apparel-Men,All,2023-05-24,2023-05-31,Clearance Push,10,2.1,
+PROMO00083,Apparel-Men,Tier2-Standalone,2023-09-05,2023-09-11,Festive Combo,25,2.02,
+PROMO00084,Apparel-Men,Tier2-Standalone,2024-03-30,2024-04-03,Clearance Push,20,1.72,
+PROMO00085,Apparel-Men,All,2024-09-17,2024-09-23,Festive Combo,20,1.72,
+PROMO00086,Apparel-Men,Metro-Standard,2025-01-11,2025-01-15,Bundle Deal,30,1.9,
+PROMO00087,Apparel-Men,Metro-Flagship,2025-01-23,2025-01-30,Bundle Deal,15,2.54,
+PROMO00088,Apparel-Men,All,2025-03-20,2025-03-24,Buy1Get1,20,2.57,
+PROMO00089,Apparel-Men,All,2025-04-19,2025-04-26,Flat % Off,25,2.04,
+PROMO00090,Apparel-Men,All,2025-07-20,2025-07-28,Festive Combo,15,2.12,
+PROMO00091,Apparel-Men,Tier3-Compact,2025-08-21,2025-08-24,Buy1Get1,20,1.92,
+PROMO00092,Apparel-Men,Metro-Flagship,2025-09-13,2025-09-21,Clearance Push,25,2.58,
+PROMO00093,Apparel-Men,All,2025-11-21,2025-11-29,Clearance Push,10,1.51,
+PROMO00094,Apparel-Women,Tier2-Standalone,2023-01-19,2023-01-24,Buy1Get1,15,1.72,
+PROMO00095,Apparel-Women,Metro-Flagship,2023-01-21,2023-01-28,Bundle Deal,15,2.38,
+PROMO00096,Apparel-Women,Tier3-Compact,2023-05-05,2023-05-08,Flat % Off,10,2.43,
+PROMO00097,Apparel-Women,All,2023-05-08,2023-05-14,Festive Combo,40,1.58,
+PROMO00098,Apparel-Women,Metro-Flagship,2023-06-13,2023-06-22,Clearance Push,20,2.19,
+PROMO00099,Apparel-Women,Metro-Flagship,2023-09-03,2023-09-10,Festive Combo,15,1.36,
+PROMO00100,Apparel-Women,All,2023-12-20,2023-12-25,Buy1Get1,30,2.06,
+PROMO00101,Apparel-Women,All,2024-01-25,2024-01-31,Festive Combo,15,2.57,
+PROMO00102,Apparel-Women,Tier2-Standalone,2024-01-28,2024-01-31,Bundle Deal,20,2.07,
+PROMO00103,Apparel-Women,All,2024-02-01,2024-02-07,Festive Combo,10,2.13,
+PROMO00104,Apparel-Women,All,2024-02-09,2024-02-18,Clearance Push,40,1.96,
+PROMO00105,Apparel-Women,Tier2-Standalone,2025-03-16,2025-03-25,Clearance Push,30,1.87,
+PROMO00106,Apparel-Women,Metro-Flagship,2025-04-08,2025-04-12,Clearance Push,20,2.4,
+PROMO00107,Apparel-Women,All,2025-10-10,2025-10-19,Festive Combo,40,1.41,
+PROMO00108,Apparel-Kids,Tier2-Standalone,2023-04-20,2023-04-24,Clearance Push,15,2.5,
+PROMO00109,Apparel-Kids,All,2023-04-27,2023-05-02,Buy1Get1,10,2.46,
+PROMO00110,Apparel-Kids,Tier2-Standalone,2023-07-14,2023-07-17,Buy1Get1,25,2.59,
+PROMO00111,Apparel-Kids,All,2023-12-02,2023-12-10,Clearance Push,30,2.58,
+PROMO00112,Apparel-Kids,Tier2-Standalone,2024-01-21,2024-01-28,Bundle Deal,25,1.81,
+PROMO00113,Apparel-Kids,Tier2-Mall,2024-05-02,2024-05-09,Buy1Get1,10,1.32,
+PROMO00114,Apparel-Kids,Tier2-Mall,2024-05-09,2024-05-14,Buy1Get1,25,2.54,
+PROMO00115,Apparel-Kids,All,2024-06-07,2024-06-15,Clearance Push,20,2.25,
+PROMO00116,Apparel-Kids,Tier3-Compact,2024-08-09,2024-08-17,Bundle Deal,10,2.29,
+PROMO00117,Apparel-Kids,All,2024-08-17,2024-08-21,Buy1Get1,15,1.31,
+PROMO00118,Apparel-Kids,Metro-Standard,2024-10-26,2024-10-30,Bundle Deal,10,1.64,
+PROMO00119,Apparel-Kids,Metro-Flagship,2025-01-12,2025-01-21,Buy1Get1,25,1.52,
+PROMO00120,Apparel-Kids,All,2025-03-06,2025-03-10,Bundle Deal,30,1.45,
+PROMO00121,Apparel-Kids,Tier2-Standalone,2025-10-27,2025-10-31,Flat % Off,10,1.51,
+PROMO00122,Apparel-Kids,Tier2-Standalone,2025-11-05,2025-11-14,Flat % Off,10,1.92,
+PROMO00123,Footwear,Tier2-Mall,2023-04-13,2023-04-22,Festive Combo,20,2.47,
+PROMO00124,Footwear,Tier2-Standalone,2023-07-01,2023-07-06,Flat % Off,20,2.03,
+PROMO00125,Footwear,All,2023-07-04,2023-07-07,Clearance Push,20,2.29,
+PROMO00126,Footwear,Tier2-Standalone,2023-10-12,2023-10-20,Festive Combo,20,1.7,
+PROMO00127,Footwear,Tier2-Standalone,2023-12-05,2023-12-08,Buy1Get1,10,2.41,
+PROMO00128,Footwear,All,2024-01-27,2024-02-03,Festive Combo,15,1.84,
+PROMO00129,Footwear,All,2024-03-11,2024-03-20,Flat % Off,25,2.31,
+PROMO00130,Footwear,Metro-Flagship,2024-03-26,2024-03-30,Clearance Push,25,1.46,
+PROMO00131,Footwear,Tier3-Compact,2024-05-04,2024-05-12,Bundle Deal,20,2.0,
+PROMO00132,Footwear,Metro-Flagship,2024-06-05,2024-06-08,Buy1Get1,25,1.93,
+PROMO00133,Footwear,Tier3-Compact,2024-08-27,2024-09-05,Bundle Deal,15,2.4,
+PROMO00134,Footwear,Metro-Standard,2024-09-24,2024-09-28,Clearance Push,30,2.44,
+PROMO00135,Footwear,Metro-Flagship,2024-11-10,2024-11-19,Buy1Get1,20,1.7,
+PROMO00136,Footwear,Metro-Standard,2024-11-26,2024-12-03,Clearance Push,25,2.22,
+PROMO00137,Footwear,All,2025-02-19,2025-02-24,Buy1Get1,15,1.44,
+PROMO00138,Footwear,Metro-Standard,2025-08-04,2025-08-11,Flat % Off,20,1.65,
+PROMO00139,Footwear,Metro-Flagship,2025-12-21,2025-12-25,Clearance Push,25,1.34,
+PROMO00140,Electronics-Accessories,Metro-Standard,2023-02-09,2023-02-14,Buy1Get1,30,1.62,
+PROMO00141,Electronics-Accessories,Tier2-Mall,2023-06-21,2023-06-30,Clearance Push,10,1.79,
+PROMO00142,Electronics-Accessories,All,2023-10-09,2023-10-16,Flat % Off,25,1.34,
+PROMO00143,Electronics-Accessories,All,2023-11-12,2023-11-15,Buy1Get1,10,2.0,
+PROMO00144,Electronics-Accessories,Tier2-Mall,2024-01-13,2024-01-20,Clearance Push,10,2.48,
+PROMO00145,Electronics-Accessories,Tier2-Mall,2024-02-14,2024-02-21,Festive Combo,15,2.06,
+PROMO00146,Electronics-Accessories,Tier3-Compact,2024-02-28,2024-03-07,Buy1Get1,10,1.36,
+PROMO00147,Electronics-Accessories,Metro-Flagship,2024-03-01,2024-03-09,Flat % Off,20,2.05,
+PROMO00148,Electronics-Accessories,All,2024-04-26,2024-04-29,Bundle Deal,10,1.81,
+PROMO00149,Electronics-Accessories,Metro-Standard,2024-05-18,2024-05-26,Flat % Off,10,1.39,
+PROMO00150,Electronics-Accessories,Metro-Standard,2024-06-16,2024-06-24,Flat % Off,25,1.67,
+PROMO00151,Electronics-Accessories,Tier2-Standalone,2024-07-05,2024-07-14,Festive Combo,15,1.91,
+PROMO00152,Electronics-Accessories,Metro-Standard,2024-09-19,2024-09-25,Flat % Off,20,2.37,
+PROMO00153,Electronics-Accessories,All,2024-10-18,2024-10-23,Flat % Off,20,2.05,
+PROMO00154,Electronics-Accessories,All,2024-11-28,2024-12-02,Flat % Off,15,2.01,
+PROMO00155,Electronics-Accessories,All,2024-12-21,2024-12-24,Bundle Deal,20,2.59,
+PROMO00156,Electronics-Accessories,All,2025-05-29,2025-06-03,Buy1Get1,20,1.97,
+PROMO00157,Electronics-Accessories,Tier2-Mall,2025-07-09,2025-07-17,Festive Combo,15,2.13,
+PROMO00158,Electronics-Accessories,Metro-Standard,2025-12-22,2025-12-27,Flat % Off,15,1.58,
+PROMO00159,Home-Decor,Metro-Flagship,2023-03-09,2023-03-15,Bundle Deal,15,1.92,
+PROMO00160,Home-Decor,Tier2-Mall,2023-03-30,2023-04-02,Bundle Deal,20,1.65,
+PROMO00161,Home-Decor,Metro-Flagship,2023-05-15,2023-05-19,Flat % Off,15,2.09,
+PROMO00162,Home-Decor,Metro-Flagship,2023-05-27,2023-06-04,Bundle Deal,10,2.08,
+PROMO00163,Home-Decor,Tier2-Mall,2023-07-25,2023-07-29,Flat % Off,20,2.11,
+PROMO00164,Home-Decor,Metro-Flagship,2023-09-07,2023-09-12,Flat % Off,30,1.42,
+PROMO00165,Home-Decor,Metro-Standard,2023-11-18,2023-11-24,Festive Combo,20,1.81,
+PROMO00166,Home-Decor,Tier2-Mall,2024-08-26,2024-08-29,Flat % Off,10,2.42,
+PROMO00167,Home-Decor,Metro-Standard,2024-09-02,2024-09-10,Festive Combo,20,1.99,
+PROMO00168,Home-Decor,Tier3-Compact,2024-10-09,2024-10-17,Clearance Push,15,1.83,
+PROMO00169,Home-Decor,All,2024-12-22,2024-12-28,Festive Combo,15,1.32,
+PROMO00170,Home-Decor,Metro-Standard,2025-01-20,2025-01-26,Festive Combo,10,2.12,
+PROMO00171,Home-Decor,Metro-Flagship,2025-03-17,2025-03-26,Bundle Deal,15,1.98,
+PROMO00172,Home-Decor,Metro-Standard,2025-03-27,2025-04-03,Buy1Get1,30,1.92,
+PROMO00173,Home-Decor,Tier2-Mall,2025-11-09,2025-11-16,Buy1Get1,30,2.43,
+PROMO00174,Seasonal-Festive,Tier3-Compact,2023-01-27,2023-02-04,Flat % Off,10,2.53,
+PROMO00175,Seasonal-Festive,Metro-Standard,2023-05-04,2023-05-13,Clearance Push,25,2.47,
+PROMO00176,Seasonal-Festive,All,2023-06-11,2023-06-15,Buy1Get1,15,1.73,
+PROMO00177,Seasonal-Festive,Tier2-Standalone,2023-11-29,2023-12-04,Flat % Off,20,1.33,
+PROMO00178,Seasonal-Festive,Tier2-Standalone,2023-12-16,2023-12-19,Bundle Deal,25,1.47,
+PROMO00179,Seasonal-Festive,Metro-Flagship,2024-03-17,2024-03-24,Buy1Get1,20,2.35,
+PROMO00180,Seasonal-Festive,All,2024-04-06,2024-04-11,Festive Combo,20,2.01,
+PROMO00181,Seasonal-Festive,Tier2-Standalone,2024-11-19,2024-11-26,Buy1Get1,30,1.83,
+PROMO00182,Seasonal-Festive,Tier3-Compact,2024-12-26,2025-01-01,Festive Combo,15,1.43,
+PROMO00183,Seasonal-Festive,All,2025-01-02,2025-01-06,Buy1Get1,15,2.19,
+PROMO00184,Seasonal-Festive,Metro-Standard,2025-03-03,2025-03-09,Flat % Off,15,1.96,
+PROMO00185,Seasonal-Festive,All,2025-03-24,2025-03-27,Buy1Get1,30,2.36,
+PROMO00186,Seasonal-Festive,Tier2-Mall,2025-07-02,2025-07-11,Flat % Off,15,2.04,
+PROMO00187,Seasonal-Festive,All,2025-07-25,2025-07-30,Flat % Off,15,2.53,
+PROMO00188,Seasonal-Festive,Metro-Standard,2025-08-18,2025-08-22,Flat % Off,15,2.38,
+PROMO00189,Seasonal-Festive,Tier2-Standalone,2025-08-22,2025-08-25,Festive Combo,15,2.26,
+PROMO00190,Seasonal-Festive,Metro-Flagship,2025-09-16,2025-09-21,Bundle Deal,30,2.4,
+PROMO00191,Seasonal-Festive,Tier2-Mall,2025-11-18,2025-11-24,Buy1Get1,30,1.58,
+PROMO00192,Seasonal-Festive,All,2025-12-01,2025-12-08,Clearance Push,25,2.19,
+PROMO00193,Grocery-Staples,All,2023-01-25,2023-01-27,Festive Combo,25,2.74,Republic Day
+PROMO00194,Apparel-Women,All,2023-01-25,2023-01-27,Festive Combo,25,2.48,Republic Day
+PROMO00195,Personal-Care,All,2023-01-25,2023-01-27,Festive Combo,30,2.44,Republic Day
+PROMO00196,Apparel-Men,All,2023-01-25,2023-01-27,Festive Combo,25,2.92,Republic Day
+PROMO00197,Grocery-Staples,All,2024-01-25,2024-01-27,Festive Combo,25,1.97,Republic Day
+PROMO00198,Apparel-Women,All,2024-01-25,2024-01-27,Festive Combo,15,2.25,Republic Day
+PROMO00199,Apparel-Men,All,2024-01-25,2024-01-27,Festive Combo,30,2.26,Republic Day
+PROMO00200,Grocery-Snacks,All,2024-01-25,2024-01-27,Festive Combo,25,2.08,Republic Day
+PROMO00201,Home-Decor,All,2025-01-25,2025-01-27,Festive Combo,15,2.99,Republic Day
+PROMO00202,Seasonal-Festive,All,2025-01-25,2025-01-27,Festive Combo,20,2.7,Republic Day
+PROMO00203,Footwear,All,2025-01-25,2025-01-27,Festive Combo,25,1.93,Republic Day
+PROMO00204,Apparel-Women,All,2025-01-25,2025-01-27,Festive Combo,25,2.85,Republic Day
+PROMO00205,Personal-Care,All,2025-01-25,2025-01-27,Festive Combo,25,2.84,Republic Day
+PROMO00206,Footwear,All,2023-03-06,2023-03-10,Festive Combo,30,3.16,Holi
+PROMO00207,Apparel-Men,All,2023-03-06,2023-03-10,Festive Combo,25,2.41,Holi
+PROMO00208,Personal-Care,All,2023-03-06,2023-03-10,Festive Combo,30,2.97,Holi
+PROMO00209,Grocery-Snacks,All,2023-03-06,2023-03-10,Festive Combo,20,1.88,Holi
+PROMO00210,Electronics-Accessories,All,2024-03-23,2024-03-27,Festive Combo,30,2.13,Holi
+PROMO00211,Apparel-Kids,All,2024-03-23,2024-03-27,Festive Combo,25,3.19,Holi
+PROMO00212,Apparel-Women,All,2024-03-23,2024-03-27,Festive Combo,20,2.22,Holi
+PROMO00213,Beverages,All,2025-03-12,2025-03-16,Festive Combo,25,2.36,Holi
+PROMO00214,Apparel-Women,All,2025-03-12,2025-03-16,Festive Combo,20,2.16,Holi
+PROMO00215,Apparel-Kids,All,2025-03-12,2025-03-16,Festive Combo,30,2.6,Holi
+PROMO00216,Personal-Care,All,2025-03-12,2025-03-16,Festive Combo,20,2.35,Holi
+PROMO00217,Seasonal-Festive,All,2025-03-12,2025-03-16,Festive Combo,15,2.69,Holi
+PROMO00218,Grocery-Snacks,All,2023-08-14,2023-08-16,Festive Combo,30,2.04,Independence Day
+PROMO00219,Apparel-Kids,All,2023-08-14,2023-08-16,Festive Combo,30,3.07,Independence Day
+PROMO00220,Apparel-Women,All,2023-08-14,2023-08-16,Festive Combo,15,2.17,Independence Day
+PROMO00221,Footwear,All,2023-08-14,2023-08-16,Festive Combo,20,2.34,Independence Day
+PROMO00222,Personal-Care,All,2024-08-14,2024-08-16,Festive Combo,30,2.21,Independence Day
+PROMO00223,Footwear,All,2024-08-14,2024-08-16,Festive Combo,25,2.1,Independence Day
+PROMO00224,Home-Decor,All,2024-08-14,2024-08-16,Festive Combo,15,3.13,Independence Day
+PROMO00225,Personal-Care,All,2025-08-14,2025-08-16,Festive Combo,20,2.17,Independence Day
+PROMO00226,Electronics-Accessories,All,2025-08-14,2025-08-16,Festive Combo,30,2.29,Independence Day
+PROMO00227,Seasonal-Festive,All,2025-08-14,2025-08-16,Festive Combo,15,2.13,Independence Day
+PROMO00228,Home-Decor,All,2025-08-14,2025-08-16,Festive Combo,25,2.19,Independence Day
+PROMO00229,Beverages,All,2025-08-14,2025-08-16,Festive Combo,20,2.17,Independence Day
+PROMO00230,Apparel-Men,All,2023-08-29,2023-08-31,Festive Combo,15,2.29,Raksha Bandhan
+PROMO00231,Electronics-Accessories,All,2023-08-29,2023-08-31,Festive Combo,20,3.0,Raksha Bandhan
+PROMO00232,Seasonal-Festive,All,2023-08-29,2023-08-31,Festive Combo,25,2.58,Raksha Bandhan
+PROMO00233,Apparel-Women,All,2024-08-18,2024-08-20,Festive Combo,25,2.13,Raksha Bandhan
+PROMO00234,Apparel-Kids,All,2024-08-18,2024-08-20,Festive Combo,20,1.85,Raksha Bandhan
+PROMO00235,Beverages,All,2024-08-18,2024-08-20,Festive Combo,25,2.69,Raksha Bandhan
+PROMO00236,Home-Care,All,2024-08-18,2024-08-20,Festive Combo,25,1.8,Raksha Bandhan
+PROMO00237,Grocery-Staples,All,2025-08-08,2025-08-10,Festive Combo,25,2.34,Raksha Bandhan
+PROMO00238,Electronics-Accessories,All,2025-08-08,2025-08-10,Festive Combo,20,3.02,Raksha Bandhan
+PROMO00239,Home-Decor,All,2025-08-08,2025-08-10,Festive Combo,20,2.08,Raksha Bandhan
+PROMO00240,Seasonal-Festive,All,2025-08-08,2025-08-10,Festive Combo,15,3.11,Raksha Bandhan
+PROMO00241,Home-Care,All,2025-08-08,2025-08-10,Festive Combo,30,2.16,Raksha Bandhan
+PROMO00242,Home-Decor,All,2023-09-17,2023-09-21,Festive Combo,20,2.64,Ganesh Chaturthi
+PROMO00243,Home-Care,All,2023-09-17,2023-09-21,Festive Combo,30,2.65,Ganesh Chaturthi
+PROMO00244,Footwear,All,2023-09-17,2023-09-21,Festive Combo,25,2.71,Ganesh Chaturthi
+PROMO00245,Apparel-Women,All,2024-09-05,2024-09-09,Festive Combo,15,2.1,Ganesh Chaturthi
+PROMO00246,Grocery-Staples,All,2024-09-05,2024-09-09,Festive Combo,25,2.39,Ganesh Chaturthi
+PROMO00247,Electronics-Accessories,All,2024-09-05,2024-09-09,Festive Combo,25,3.02,Ganesh Chaturthi
+PROMO00248,Personal-Care,All,2025-08-25,2025-08-29,Festive Combo,30,2.87,Ganesh Chaturthi
+PROMO00249,Home-Decor,All,2025-08-25,2025-08-29,Festive Combo,20,2.75,Ganesh Chaturthi
+PROMO00250,Apparel-Women,All,2025-08-25,2025-08-29,Festive Combo,30,2.38,Ganesh Chaturthi
+PROMO00251,Home-Care,All,2023-10-12,2023-10-18,Festive Combo,30,2.88,Navratri_Dussehra
+PROMO00252,Apparel-Women,All,2023-10-12,2023-10-18,Festive Combo,20,1.82,Navratri_Dussehra
+PROMO00253,Seasonal-Festive,All,2023-10-12,2023-10-18,Festive Combo,25,3.12,Navratri_Dussehra
+PROMO00254,Home-Decor,All,2023-10-12,2023-10-18,Festive Combo,15,2.15,Navratri_Dussehra
+PROMO00255,Beverages,All,2024-10-21,2024-10-27,Festive Combo,30,3.17,Navratri_Dussehra
+PROMO00256,Home-Care,All,2024-10-21,2024-10-27,Festive Combo,25,3.12,Navratri_Dussehra
+PROMO00257,Electronics-Accessories,All,2024-10-21,2024-10-27,Festive Combo,20,2.0,Navratri_Dussehra
+PROMO00258,Home-Decor,All,2024-10-21,2024-10-27,Festive Combo,15,2.2,Navratri_Dussehra
+PROMO00259,Footwear,All,2025-09-29,2025-10-05,Festive Combo,25,2.76,Navratri_Dussehra
+PROMO00260,Home-Decor,All,2025-09-29,2025-10-05,Festive Combo,20,2.88,Navratri_Dussehra
+PROMO00261,Beverages,All,2025-09-29,2025-10-05,Festive Combo,15,2.69,Navratri_Dussehra
+PROMO00262,Grocery-Snacks,All,2025-09-29,2025-10-05,Festive Combo,20,3.08,Navratri_Dussehra
+PROMO00263,Apparel-Kids,All,2025-09-29,2025-10-05,Festive Combo,30,1.96,Navratri_Dussehra
+PROMO00264,Apparel-Men,All,2023-11-08,2023-11-16,Festive Combo,15,2.46,Diwali
+PROMO00265,Electronics-Accessories,All,2023-11-08,2023-11-16,Festive Combo,25,2.35,Diwali
+PROMO00266,Apparel-Women,All,2023-11-08,2023-11-16,Festive Combo,20,2.92,Diwali
+PROMO00267,Footwear,All,2023-11-08,2023-11-16,Festive Combo,30,2.75,Diwali
+PROMO00268,Seasonal-Festive,All,2023-11-08,2023-11-16,Festive Combo,25,2.71,Diwali
+PROMO00269,Grocery-Staples,All,2024-10-28,2024-11-05,Festive Combo,25,2.71,Diwali
+PROMO00270,Grocery-Snacks,All,2024-10-28,2024-11-05,Festive Combo,30,2.91,Diwali
+PROMO00271,Home-Care,All,2024-10-28,2024-11-05,Festive Combo,20,2.9,Diwali
+PROMO00272,Footwear,All,2025-10-16,2025-10-24,Festive Combo,30,2.84,Diwali
+PROMO00273,Electronics-Accessories,All,2025-10-16,2025-10-24,Festive Combo,15,1.91,Diwali
+PROMO00274,Home-Decor,All,2025-10-16,2025-10-24,Festive Combo,30,1.85,Diwali
+PROMO00275,Apparel-Women,All,2025-10-16,2025-10-24,Festive Combo,20,2.13,Diwali
+PROMO00276,Grocery-Snacks,All,2023-12-16,2024-01-01,Festive Combo,30,2.22,Christmas_NewYear
+PROMO00277,Seasonal-Festive,All,2023-12-16,2024-01-01,Festive Combo,15,3.07,Christmas_NewYear
+PROMO00278,Home-Care,All,2023-12-16,2024-01-01,Festive Combo,25,2.77,Christmas_NewYear
+PROMO00279,Beverages,All,2023-12-16,2024-01-01,Festive Combo,15,2.67,Christmas_NewYear
+PROMO00280,Home-Decor,All,2023-12-16,2024-01-01,Festive Combo,20,3.0,Christmas_NewYear
+PROMO00281,Seasonal-Festive,All,2024-12-16,2025-01-01,Festive Combo,25,1.89,Christmas_NewYear
+PROMO00282,Beverages,All,2024-12-16,2025-01-01,Festive Combo,25,2.57,Christmas_NewYear
+PROMO00283,Electronics-Accessories,All,2024-12-16,2025-01-01,Festive Combo,20,2.21,Christmas_NewYear
+PROMO00284,Apparel-Women,All,2024-12-16,2025-01-01,Festive Combo,25,3.04,Christmas_NewYear
+PROMO00285,Footwear,All,2025-12-16,2026-01-01,Festive Combo,30,2.72,Christmas_NewYear
+PROMO00286,Beverages,All,2025-12-16,2026-01-01,Festive Combo,30,1.97,Christmas_NewYear
+PROMO00287,Grocery-Snacks,All,2025-12-16,2026-01-01,Festive Combo,25,1.94,Christmas_NewYear
+PROMO00288,Apparel-Men,All,2025-12-16,2026-01-01,Festive Combo,20,2.79,Christmas_NewYear

@@ -1,0 +1,6 @@
+I backtested two demand estimates for an intermittent (Z-class) SKU with 63%
+zero-sale days: a naive unconditional mean (148.6% WAPE) and Croston's method
+(149.1% WAPE) — essentially tied, neither good. Explain to a planner why
+day-level WAPE is a poor way to judge a forecasting method for intermittent
+demand specifically, and what metric or use case would actually show
+Croston's method's real advantage

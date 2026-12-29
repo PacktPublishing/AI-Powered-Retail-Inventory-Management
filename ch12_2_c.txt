@@ -1,0 +1,8 @@
+Three findings from our supplier data: (1) 70% of historical POs fall below
+supplier MOQ at the PO-total level, (2) supplier capacity utilization has
+never exceeded 40%, (3) zero PO lines have ever cleared a price-break
+threshold, because the largest single order is 336 units against a 500-unit
+break. Given (2) shows there's real spare capacity, propose how order
+consolidation (e.g. ordering at the DC level, batching multiple stores' needs
+into one PO) could address both (1) and (3) at once, without needing any new
+supplier capacity.

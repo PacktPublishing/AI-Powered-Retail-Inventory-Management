@@ -1,0 +1,11 @@
+Explain the three components of an AI agent — tools (what it can call: a
+database query, a solver, an email sender), memory (what it remembers
+between steps: today's exception list, a planner's earlier override), and
+planning (how it decides what to do next without a human scripting every
+step) — using this course's own material as the concrete example: the
+reorder check (Ch 4), the optimization solver (Ch 9.4), and the Escalation
+Matrix (Ch 4.3) are the TOOLS; the running list of today's flagged items is
+the MEMORY; deciding which flagged item to address first, and whether to
+auto-execute or escalate, is the PLANNING. Explain why this is different from
+Chapter 3's "Assistant" tier on the AI maturity ladder — where a human
+triggers each step — versus a true agent that chains these together itself.

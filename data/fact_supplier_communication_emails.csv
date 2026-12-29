@@ -1,0 +1,901 @@
+email_id,supplier_id,date,subject,raw_email_text,email_type,true_risk_label
+EMAIL00001,SUP0076,2025-08-27,Shipment Confirmation - PO NPO0125152,"Hi Team,
+
+This is to confirm PO NPO0125152 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 76",routine_update,Low
+EMAIL00002,SUP0028,2025-03-01,Shipment Confirmation - PO NPO0692995,"Hi Team,
+
+This is to confirm PO NPO0692995 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Bharat Mfg Co 28",routine_update,Low
+EMAIL00003,SUP0007,2023-04-26,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 11918 units/week for the next 4 weeks. Please plan accordingly.
+
+Regards,
+Metro Exports 7",capacity_constraint,Medium
+EMAIL00004,SUP0003,2024-11-10,Shipment Confirmation - PO NPO0771529,"Hi Team,
+
+This is to confirm PO NPO0771529 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 3",routine_update,Low
+EMAIL00005,SUP0004,2024-01-22,Shipment Confirmation - PO NPO0751509,"Hi Team,
+
+This is to confirm PO NPO0751509 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Suntech Agencies 4",routine_update,Low
+EMAIL00006,SUP0068,2023-10-04,Shipment Confirmation - PO NPO0198444,"Hi Team,
+
+This is to confirm PO NPO0198444 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Bharat Mfg Co 68",routine_update,Low
+EMAIL00007,SUP0077,2024-12-14,Shipment Confirmation - PO NPO0343532,"Hi Team,
+
+This is to confirm PO NPO0343532 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Metro Exports 77",routine_update,Low
+EMAIL00008,SUP0049,2023-08-24,Shipment Confirmation - PO NPO0877492,"Hi Team,
+
+This is to confirm PO NPO0877492 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Globex Agencies 49",routine_update,Low
+EMAIL00009,SUP0023,2023-07-31,Shipment Confirmation - PO NPO0085007,"Hi Team,
+
+This is to confirm PO NPO0085007 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 23",routine_update,Low
+EMAIL00010,SUP0050,2025-08-13,Quality Deviation Notice - Batch B8615,"Dear Team,
+
+We have identified a quality deviation in batch B8615, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 14-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Nova Traders 50",quality_issue,High
+EMAIL00011,SUP0053,2025-06-05,Slight Delay Expected - PO NPO0919715,"Dear Team,
+
+We wanted to flag that PO NPO0919715 will be delayed by approximately 7 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Vertex Mfg Co 53",delay_notice,Medium
+EMAIL00012,SUP0006,2024-11-05,Shipment Confirmation - PO NPO0459391,"Hi Team,
+
+This is to confirm PO NPO0459391 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 6",routine_update,Low
+EMAIL00013,SUP0014,2025-11-04,Shipment Confirmation - PO NPO0137261,"Hi Team,
+
+This is to confirm PO NPO0137261 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Suntech Agencies 14",routine_update,Low
+EMAIL00014,SUP0035,2024-08-24,Shipment Confirmation - PO NPO0710544,"Hi Team,
+
+This is to confirm PO NPO0710544 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 35",routine_update,Low
+EMAIL00015,SUP0076,2025-02-14,Shipment Confirmation - PO NPO0277213,"Hi Team,
+
+This is to confirm PO NPO0277213 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 76",routine_update,Low
+EMAIL00016,SUP0075,2025-07-12,Shipment Confirmation - PO NPO0830444,"Hi Team,
+
+This is to confirm PO NPO0830444 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 75",routine_update,Low
+EMAIL00017,SUP0001,2025-06-27,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 7% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Prime Industries 1",price_increase,Medium
+EMAIL00018,SUP0077,2024-03-11,Quality Deviation Notice - Batch B6963,"Dear Team,
+
+We have identified a quality deviation in batch B6963, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 18-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Metro Exports 77",quality_issue,High
+EMAIL00019,SUP0014,2025-07-03,Slight Delay Expected - PO NPO0628167,"Dear Team,
+
+We wanted to flag that PO NPO0628167 will be delayed by approximately 10 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Suntech Agencies 14",delay_notice,Medium
+EMAIL00020,SUP0036,2023-02-21,Slight Delay Expected - PO NPO0311793,"Dear Team,
+
+We wanted to flag that PO NPO0311793 will be delayed by approximately 7 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Kavya Industries 36",delay_notice,Medium
+EMAIL00021,SUP0063,2023-12-02,Shipment Confirmation - PO NPO0937316,"Hi Team,
+
+This is to confirm PO NPO0937316 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 63",routine_update,Low
+EMAIL00022,SUP0036,2024-08-11,Quality Deviation Notice - Batch B9866,"Dear Team,
+
+We have identified a quality deviation in batch B9866, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 17-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Kavya Industries 36",quality_issue,High
+EMAIL00023,SUP0034,2024-01-10,Shipment Confirmation - PO NPO0251532,"Hi Team,
+
+This is to confirm PO NPO0251532 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Suntech Agencies 34",routine_update,Low
+EMAIL00024,SUP0031,2024-12-14,Shipment Confirmation - PO NPO0836884,"Hi Team,
+
+This is to confirm PO NPO0836884 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 31",routine_update,Low
+EMAIL00025,SUP0064,2024-01-14,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 10% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Suntech Agencies 64",price_increase,Medium
+EMAIL00026,SUP0019,2023-02-11,Shipment Confirmation - PO NPO0450951,"Hi Team,
+
+This is to confirm PO NPO0450951 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Globex Agencies 19",routine_update,Low
+EMAIL00027,SUP0051,2024-01-08,Shipment Confirmation - PO NPO0257962,"Hi Team,
+
+This is to confirm PO NPO0257962 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 51",routine_update,Low
+EMAIL00028,SUP0007,2025-08-05,Shipment Confirmation - PO NPO0205763,"Hi Team,
+
+This is to confirm PO NPO0205763 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Metro Exports 7",routine_update,Low
+EMAIL00029,SUP0074,2025-05-20,Shipment Confirmation - PO NPO0003212,"Hi Team,
+
+This is to confirm PO NPO0003212 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Suntech Agencies 74",routine_update,Low
+EMAIL00030,SUP0046,2024-12-18,Shipment Confirmation - PO NPO0186149,"Hi Team,
+
+This is to confirm PO NPO0186149 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 46",routine_update,Low
+EMAIL00031,SUP0031,2024-02-17,Shipment Confirmation - PO NPO0988895,"Hi Team,
+
+This is to confirm PO NPO0988895 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 31",routine_update,Low
+EMAIL00032,SUP0033,2024-07-26,Shipment Confirmation - PO NPO0198836,"Hi Team,
+
+This is to confirm PO NPO0198836 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 33",routine_update,Low
+EMAIL00033,SUP0028,2024-04-21,Shipment Confirmation - PO NPO0179305,"Hi Team,
+
+This is to confirm PO NPO0179305 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Bharat Mfg Co 28",routine_update,Low
+EMAIL00034,SUP0060,2023-03-03,Shipment Confirmation - PO NPO0162583,"Hi Team,
+
+This is to confirm PO NPO0162583 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Nova Traders 60",routine_update,Low
+EMAIL00035,SUP0060,2023-07-20,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 5% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Nova Traders 60",price_increase,Medium
+EMAIL00036,SUP0080,2025-02-15,Slight Delay Expected - PO NPO0821613,"Dear Team,
+
+We wanted to flag that PO NPO0821613 will be delayed by approximately 16 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Nova Traders 80",delay_notice,Medium
+EMAIL00037,SUP0026,2023-08-22,Shipment Confirmation - PO NPO0927850,"Hi Team,
+
+This is to confirm PO NPO0927850 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 26",routine_update,Low
+EMAIL00038,SUP0057,2025-09-20,Slight Delay Expected - PO NPO0542848,"Dear Team,
+
+We wanted to flag that PO NPO0542848 will be delayed by approximately 20 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Metro Exports 57",delay_notice,Medium
+EMAIL00039,SUP0005,2024-06-16,Quality Deviation Notice - Batch B6249,"Dear Team,
+
+We have identified a quality deviation in batch B6249, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 4-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Anand Traders 5",quality_issue,High
+EMAIL00040,SUP0069,2023-08-10,Slight Delay Expected - PO NPO0868506,"Dear Team,
+
+We wanted to flag that PO NPO0868506 will be delayed by approximately 9 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Globex Agencies 69",delay_notice,Medium
+EMAIL00041,SUP0066,2025-06-21,Shipment Confirmation - PO NPO0617721,"Hi Team,
+
+This is to confirm PO NPO0617721 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 66",routine_update,Low
+EMAIL00042,SUP0045,2025-03-24,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 27199 units/week for the next 3 weeks. Please plan accordingly.
+
+Regards,
+Anand Traders 45",capacity_constraint,Medium
+EMAIL00043,SUP0038,2023-09-05,Shipment Confirmation - PO NPO0536973,"Hi Team,
+
+This is to confirm PO NPO0536973 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Bharat Mfg Co 38",routine_update,Low
+EMAIL00044,SUP0076,2025-09-21,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 18610 units/week for the next 5 weeks. Please plan accordingly.
+
+Regards,
+Kavya Industries 76",capacity_constraint,Medium
+EMAIL00045,SUP0069,2023-07-18,Shipment Confirmation - PO NPO0903196,"Hi Team,
+
+This is to confirm PO NPO0903196 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Globex Agencies 69",routine_update,Low
+EMAIL00046,SUP0054,2023-07-04,URGENT: Disruption to Operations,"Dear Team,
+
+We regret to inform you of an incident at our facility (an extended power outage) that has halted production. We are currently unable to commit to delivery dates for open POs and will provide an update within 18 days once we assess the situation. We understand the impact this may have and apologize for the disruption.
+
+Regards,
+Suntech Agencies 54",force_majeure,High
+EMAIL00047,SUP0076,2025-05-30,Shipment Confirmation - PO NPO0885675,"Hi Team,
+
+This is to confirm PO NPO0885675 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 76",routine_update,Low
+EMAIL00048,SUP0054,2025-01-05,Slight Delay Expected - PO NPO0571998,"Dear Team,
+
+We wanted to flag that PO NPO0571998 will be delayed by approximately 12 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Suntech Agencies 54",delay_notice,Medium
+EMAIL00049,SUP0048,2024-08-07,Quality Deviation Notice - Batch B4343,"Dear Team,
+
+We have identified a quality deviation in batch B4343, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 4-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Bharat Mfg Co 48",quality_issue,High
+EMAIL00050,SUP0061,2025-09-21,Shipment Confirmation - PO NPO0125526,"Hi Team,
+
+This is to confirm PO NPO0125526 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 61",routine_update,Low
+EMAIL00051,SUP0043,2023-12-02,Quality Deviation Notice - Batch B3644,"Dear Team,
+
+We have identified a quality deviation in batch B3644, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 10-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Vertex Mfg Co 43",quality_issue,High
+EMAIL00052,SUP0071,2024-10-13,Shipment Confirmation - PO NPO0965754,"Hi Team,
+
+This is to confirm PO NPO0965754 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 71",routine_update,Low
+EMAIL00053,SUP0071,2023-01-23,Quality Deviation Notice - Batch B4201,"Dear Team,
+
+We have identified a quality deviation in batch B4201, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 16-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Prime Industries 71",quality_issue,High
+EMAIL00054,SUP0068,2024-03-05,Slight Delay Expected - PO NPO0572902,"Dear Team,
+
+We wanted to flag that PO NPO0572902 will be delayed by approximately 12 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Bharat Mfg Co 68",delay_notice,Medium
+EMAIL00055,SUP0003,2024-09-03,Shipment Confirmation - PO NPO0441218,"Hi Team,
+
+This is to confirm PO NPO0441218 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 3",routine_update,Low
+EMAIL00056,SUP0029,2023-09-08,Shipment Confirmation - PO NPO0472962,"Hi Team,
+
+This is to confirm PO NPO0472962 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Globex Agencies 29",routine_update,Low
+EMAIL00057,SUP0075,2024-08-10,Quality Deviation Notice - Batch B8064,"Dear Team,
+
+We have identified a quality deviation in batch B8064, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 5-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Anand Traders 75",quality_issue,High
+EMAIL00058,SUP0059,2024-03-10,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 28890 units/week for the next 5 weeks. Please plan accordingly.
+
+Regards,
+Globex Agencies 59",capacity_constraint,Medium
+EMAIL00059,SUP0060,2025-06-04,Quality Deviation Notice - Batch B7134,"Dear Team,
+
+We have identified a quality deviation in batch B7134, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 12-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Nova Traders 60",quality_issue,High
+EMAIL00060,SUP0055,2023-07-01,Shipment Confirmation - PO NPO0875002,"Hi Team,
+
+This is to confirm PO NPO0875002 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 55",routine_update,Low
+EMAIL00061,SUP0056,2025-08-07,Shipment Confirmation - PO NPO0367759,"Hi Team,
+
+This is to confirm PO NPO0367759 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 56",routine_update,Low
+EMAIL00062,SUP0021,2023-12-17,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 12% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Prime Industries 21",price_increase,Medium
+EMAIL00063,SUP0030,2025-05-23,Slight Delay Expected - PO NPO0104861,"Dear Team,
+
+We wanted to flag that PO NPO0104861 will be delayed by approximately 17 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Nova Traders 30",delay_notice,Medium
+EMAIL00064,SUP0070,2023-11-20,Shipment Confirmation - PO NPO0280814,"Hi Team,
+
+This is to confirm PO NPO0280814 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Nova Traders 70",routine_update,Low
+EMAIL00065,SUP0052,2023-01-25,Slight Delay Expected - PO NPO0851737,"Dear Team,
+
+We wanted to flag that PO NPO0851737 will be delayed by approximately 11 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Apex Exports 52",delay_notice,Medium
+EMAIL00066,SUP0044,2025-08-07,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 12% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Suntech Agencies 44",price_increase,Medium
+EMAIL00067,SUP0033,2024-06-04,Shipment Confirmation - PO NPO0691266,"Hi Team,
+
+This is to confirm PO NPO0691266 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 33",routine_update,Low
+EMAIL00068,SUP0044,2023-08-29,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 13577 units/week for the next 5 weeks. Please plan accordingly.
+
+Regards,
+Suntech Agencies 44",capacity_constraint,Medium
+EMAIL00069,SUP0019,2025-12-07,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 2833 units/week for the next 2 weeks. Please plan accordingly.
+
+Regards,
+Globex Agencies 19",capacity_constraint,Medium
+EMAIL00070,SUP0071,2023-09-21,Shipment Confirmation - PO NPO0471815,"Hi Team,
+
+This is to confirm PO NPO0471815 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 71",routine_update,Low
+EMAIL00071,SUP0035,2025-04-05,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 9276 units/week for the next 2 weeks. Please plan accordingly.
+
+Regards,
+Anand Traders 35",capacity_constraint,Medium
+EMAIL00072,SUP0054,2024-03-15,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 34705 units/week for the next 2 weeks. Please plan accordingly.
+
+Regards,
+Suntech Agencies 54",capacity_constraint,Medium
+EMAIL00073,SUP0059,2024-07-08,Shipment Confirmation - PO NPO0474337,"Hi Team,
+
+This is to confirm PO NPO0474337 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Globex Agencies 59",routine_update,Low
+EMAIL00074,SUP0001,2023-12-29,Shipment Confirmation - PO NPO0743989,"Hi Team,
+
+This is to confirm PO NPO0743989 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 1",routine_update,Low
+EMAIL00075,SUP0038,2024-11-24,Shipment Confirmation - PO NPO0681151,"Hi Team,
+
+This is to confirm PO NPO0681151 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Bharat Mfg Co 38",routine_update,Low
+EMAIL00076,SUP0021,2025-04-18,Slight Delay Expected - PO NPO0626462,"Dear Team,
+
+We wanted to flag that PO NPO0626462 will be delayed by approximately 14 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Prime Industries 21",delay_notice,Medium
+EMAIL00077,SUP0068,2025-05-17,Shipment Confirmation - PO NPO0094891,"Hi Team,
+
+This is to confirm PO NPO0094891 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Bharat Mfg Co 68",routine_update,Low
+EMAIL00078,SUP0058,2023-04-12,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 5677 units/week for the next 2 weeks. Please plan accordingly.
+
+Regards,
+Bharat Mfg Co 58",capacity_constraint,Medium
+EMAIL00079,SUP0055,2024-07-16,Shipment Confirmation - PO NPO0442061,"Hi Team,
+
+This is to confirm PO NPO0442061 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 55",routine_update,Low
+EMAIL00080,SUP0057,2023-11-07,Shipment Confirmation - PO NPO0307021,"Hi Team,
+
+This is to confirm PO NPO0307021 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Metro Exports 57",routine_update,Low
+EMAIL00081,SUP0069,2025-03-05,Shipment Confirmation - PO NPO0008390,"Hi Team,
+
+This is to confirm PO NPO0008390 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Globex Agencies 69",routine_update,Low
+EMAIL00082,SUP0026,2025-08-25,Slight Delay Expected - PO NPO0317263,"Dear Team,
+
+We wanted to flag that PO NPO0317263 will be delayed by approximately 16 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Kavya Industries 26",delay_notice,Medium
+EMAIL00083,SUP0045,2023-05-05,Shipment Confirmation - PO NPO0259588,"Hi Team,
+
+This is to confirm PO NPO0259588 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 45",routine_update,Low
+EMAIL00084,SUP0023,2024-06-15,Shipment Confirmation - PO NPO0561004,"Hi Team,
+
+This is to confirm PO NPO0561004 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 23",routine_update,Low
+EMAIL00085,SUP0070,2025-07-11,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 10% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Nova Traders 70",price_increase,Medium
+EMAIL00086,SUP0010,2024-08-08,Shipment Confirmation - PO NPO0926226,"Hi Team,
+
+This is to confirm PO NPO0926226 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Nova Traders 10",routine_update,Low
+EMAIL00087,SUP0060,2023-12-19,Shipment Confirmation - PO NPO0794310,"Hi Team,
+
+This is to confirm PO NPO0794310 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Nova Traders 60",routine_update,Low
+EMAIL00088,SUP0028,2024-09-18,Shipment Confirmation - PO NPO0342087,"Hi Team,
+
+This is to confirm PO NPO0342087 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Bharat Mfg Co 28",routine_update,Low
+EMAIL00089,SUP0029,2025-05-20,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 12471 units/week for the next 4 weeks. Please plan accordingly.
+
+Regards,
+Globex Agencies 29",capacity_constraint,Medium
+EMAIL00090,SUP0003,2024-09-28,Shipment Confirmation - PO NPO0758959,"Hi Team,
+
+This is to confirm PO NPO0758959 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 3",routine_update,Low
+EMAIL00091,SUP0069,2025-11-22,Quality Deviation Notice - Batch B7761,"Dear Team,
+
+We have identified a quality deviation in batch B7761, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 7-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Globex Agencies 69",quality_issue,High
+EMAIL00092,SUP0049,2024-05-06,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 10% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Globex Agencies 49",price_increase,Medium
+EMAIL00093,SUP0045,2023-10-31,Shipment Confirmation - PO NPO0673864,"Hi Team,
+
+This is to confirm PO NPO0673864 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 45",routine_update,Low
+EMAIL00094,SUP0053,2024-01-13,Slight Delay Expected - PO NPO0038585,"Dear Team,
+
+We wanted to flag that PO NPO0038585 will be delayed by approximately 9 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Vertex Mfg Co 53",delay_notice,Medium
+EMAIL00095,SUP0069,2023-09-21,Quality Deviation Notice - Batch B7804,"Dear Team,
+
+We have identified a quality deviation in batch B7804, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 3-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Globex Agencies 69",quality_issue,High
+EMAIL00096,SUP0036,2023-10-22,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 5% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Kavya Industries 36",price_increase,Medium
+EMAIL00097,SUP0072,2023-01-13,Shipment Confirmation - PO NPO0477725,"Hi Team,
+
+This is to confirm PO NPO0477725 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Apex Exports 72",routine_update,Low
+EMAIL00098,SUP0055,2023-07-18,Slight Delay Expected - PO NPO0161430,"Dear Team,
+
+We wanted to flag that PO NPO0161430 will be delayed by approximately 5 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Anand Traders 55",delay_notice,Medium
+EMAIL00099,SUP0031,2023-01-07,Quality Deviation Notice - Batch B9091,"Dear Team,
+
+We have identified a quality deviation in batch B9091, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 3-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Prime Industries 31",quality_issue,High
+EMAIL00100,SUP0050,2023-02-03,Slight Delay Expected - PO NPO0469664,"Dear Team,
+
+We wanted to flag that PO NPO0469664 will be delayed by approximately 13 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Nova Traders 50",delay_notice,Medium
+EMAIL00101,SUP0037,2025-11-23,Slight Delay Expected - PO NPO0769639,"Dear Team,
+
+We wanted to flag that PO NPO0769639 will be delayed by approximately 3 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Metro Exports 37",delay_notice,Medium
+EMAIL00102,SUP0047,2024-02-08,Slight Delay Expected - PO NPO0313589,"Dear Team,
+
+We wanted to flag that PO NPO0313589 will be delayed by approximately 18 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Metro Exports 47",delay_notice,Medium
+EMAIL00103,SUP0011,2025-10-29,Shipment Confirmation - PO NPO0760351,"Hi Team,
+
+This is to confirm PO NPO0760351 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 11",routine_update,Low
+EMAIL00104,SUP0077,2025-09-28,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 7993 units/week for the next 2 weeks. Please plan accordingly.
+
+Regards,
+Metro Exports 77",capacity_constraint,Medium
+EMAIL00105,SUP0073,2025-06-06,Shipment Confirmation - PO NPO0714024,"Hi Team,
+
+This is to confirm PO NPO0714024 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 73",routine_update,Low
+EMAIL00106,SUP0027,2024-12-04,Shipment Confirmation - PO NPO0396076,"Hi Team,
+
+This is to confirm PO NPO0396076 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Metro Exports 27",routine_update,Low
+EMAIL00107,SUP0073,2024-10-21,Shipment Confirmation - PO NPO0747209,"Hi Team,
+
+This is to confirm PO NPO0747209 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 73",routine_update,Low
+EMAIL00108,SUP0023,2024-09-06,Shipment Confirmation - PO NPO0884433,"Hi Team,
+
+This is to confirm PO NPO0884433 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 23",routine_update,Low
+EMAIL00109,SUP0057,2025-07-01,Shipment Confirmation - PO NPO0172440,"Hi Team,
+
+This is to confirm PO NPO0172440 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Metro Exports 57",routine_update,Low
+EMAIL00110,SUP0079,2024-04-29,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 5% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Globex Agencies 79",price_increase,Medium
+EMAIL00111,SUP0069,2025-04-17,Shipment Confirmation - PO NPO0973882,"Hi Team,
+
+This is to confirm PO NPO0973882 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Globex Agencies 69",routine_update,Low
+EMAIL00112,SUP0080,2024-12-21,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 11998 units/week for the next 3 weeks. Please plan accordingly.
+
+Regards,
+Nova Traders 80",capacity_constraint,Medium
+EMAIL00113,SUP0005,2024-06-24,Shipment Confirmation - PO NPO0675606,"Hi Team,
+
+This is to confirm PO NPO0675606 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 5",routine_update,Low
+EMAIL00114,SUP0029,2023-02-19,Slight Delay Expected - PO NPO0033592,"Dear Team,
+
+We wanted to flag that PO NPO0033592 will be delayed by approximately 18 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Globex Agencies 29",delay_notice,Medium
+EMAIL00115,SUP0021,2024-07-31,Shipment Confirmation - PO NPO0058522,"Hi Team,
+
+This is to confirm PO NPO0058522 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 21",routine_update,Low
+EMAIL00116,SUP0027,2024-01-27,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 18013 units/week for the next 3 weeks. Please plan accordingly.
+
+Regards,
+Metro Exports 27",capacity_constraint,Medium
+EMAIL00117,SUP0005,2024-08-26,URGENT: Disruption to Operations,"Dear Team,
+
+We regret to inform you of an incident at our facility (a labor strike) that has halted production. We are currently unable to commit to delivery dates for open POs and will provide an update within 13 days once we assess the situation. We understand the impact this may have and apologize for the disruption.
+
+Regards,
+Anand Traders 5",force_majeure,High
+EMAIL00118,SUP0020,2023-09-15,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 22573 units/week for the next 3 weeks. Please plan accordingly.
+
+Regards,
+Nova Traders 20",capacity_constraint,Medium
+EMAIL00119,SUP0044,2024-09-02,Quality Deviation Notice - Batch B5488,"Dear Team,
+
+We have identified a quality deviation in batch B5488, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 9-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Suntech Agencies 44",quality_issue,High
+EMAIL00120,SUP0065,2025-09-10,Shipment Confirmation - PO NPO0940473,"Hi Team,
+
+This is to confirm PO NPO0940473 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 65",routine_update,Low
+EMAIL00121,SUP0069,2024-07-17,Quality Deviation Notice - Batch B8742,"Dear Team,
+
+We have identified a quality deviation in batch B8742, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 16-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Globex Agencies 69",quality_issue,High
+EMAIL00122,SUP0039,2023-06-02,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 3605 units/week for the next 4 weeks. Please plan accordingly.
+
+Regards,
+Globex Agencies 39",capacity_constraint,Medium
+EMAIL00123,SUP0038,2023-08-15,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 20002 units/week for the next 4 weeks. Please plan accordingly.
+
+Regards,
+Bharat Mfg Co 38",capacity_constraint,Medium
+EMAIL00124,SUP0021,2023-03-08,Shipment Confirmation - PO NPO0896055,"Hi Team,
+
+This is to confirm PO NPO0896055 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 21",routine_update,Low
+EMAIL00125,SUP0067,2023-10-28,Shipment Confirmation - PO NPO0981023,"Hi Team,
+
+This is to confirm PO NPO0981023 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Metro Exports 67",routine_update,Low
+EMAIL00126,SUP0075,2025-01-06,Slight Delay Expected - PO NPO0580476,"Dear Team,
+
+We wanted to flag that PO NPO0580476 will be delayed by approximately 8 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Anand Traders 75",delay_notice,Medium
+EMAIL00127,SUP0035,2025-03-31,Shipment Confirmation - PO NPO0253803,"Hi Team,
+
+This is to confirm PO NPO0253803 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 35",routine_update,Low
+EMAIL00128,SUP0075,2023-08-18,Shipment Confirmation - PO NPO0692572,"Hi Team,
+
+This is to confirm PO NPO0692572 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Anand Traders 75",routine_update,Low
+EMAIL00129,SUP0051,2023-07-11,Quality Deviation Notice - Batch B9601,"Dear Team,
+
+We have identified a quality deviation in batch B9601, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 13-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Prime Industries 51",quality_issue,High
+EMAIL00130,SUP0018,2025-05-31,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 9% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Bharat Mfg Co 18",price_increase,Medium
+EMAIL00131,SUP0021,2025-08-12,Slight Delay Expected - PO NPO0233094,"Dear Team,
+
+We wanted to flag that PO NPO0233094 will be delayed by approximately 13 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Prime Industries 21",delay_notice,Medium
+EMAIL00132,SUP0043,2024-01-05,URGENT: Disruption to Operations,"Dear Team,
+
+We regret to inform you of an incident at our facility (a machinery breakdown) that has halted production. We are currently unable to commit to delivery dates for open POs and will provide an update within 8 days once we assess the situation. We understand the impact this may have and apologize for the disruption.
+
+Regards,
+Vertex Mfg Co 43",force_majeure,High
+EMAIL00133,SUP0040,2023-02-18,Shipment Confirmation - PO NPO0219496,"Hi Team,
+
+This is to confirm PO NPO0219496 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Nova Traders 40",routine_update,Low
+EMAIL00134,SUP0031,2023-07-27,URGENT: Disruption to Operations,"Dear Team,
+
+We regret to inform you of an incident at our facility (a flood affecting the ground floor warehouse) that has halted production. We are currently unable to commit to delivery dates for open POs and will provide an update within 13 days once we assess the situation. We understand the impact this may have and apologize for the disruption.
+
+Regards,
+Prime Industries 31",force_majeure,High
+EMAIL00135,SUP0018,2023-04-05,Slight Delay Expected - PO NPO0221809,"Dear Team,
+
+We wanted to flag that PO NPO0221809 will be delayed by approximately 11 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Bharat Mfg Co 18",delay_notice,Medium
+EMAIL00136,SUP0071,2023-03-20,Shipment Confirmation - PO NPO0050518,"Hi Team,
+
+This is to confirm PO NPO0050518 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 71",routine_update,Low
+EMAIL00137,SUP0068,2024-07-03,Shipment Confirmation - PO NPO0055612,"Hi Team,
+
+This is to confirm PO NPO0055612 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Bharat Mfg Co 68",routine_update,Low
+EMAIL00138,SUP0016,2024-11-18,Shipment Confirmation - PO NPO0317498,"Hi Team,
+
+This is to confirm PO NPO0317498 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 16",routine_update,Low
+EMAIL00139,SUP0001,2023-11-10,URGENT: Disruption to Operations,"Dear Team,
+
+We regret to inform you of an incident at our facility (a fire in the packing unit) that has halted production. We are currently unable to commit to delivery dates for open POs and will provide an update within 19 days once we assess the situation. We understand the impact this may have and apologize for the disruption.
+
+Regards,
+Prime Industries 1",force_majeure,High
+EMAIL00140,SUP0034,2024-04-11,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 15223 units/week for the next 5 weeks. Please plan accordingly.
+
+Regards,
+Suntech Agencies 34",capacity_constraint,Medium
+EMAIL00141,SUP0045,2023-10-14,Quality Deviation Notice - Batch B2595,"Dear Team,
+
+We have identified a quality deviation in batch B2595, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 3-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Anand Traders 45",quality_issue,High
+EMAIL00142,SUP0046,2024-01-06,Shipment Confirmation - PO NPO0982461,"Hi Team,
+
+This is to confirm PO NPO0982461 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Kavya Industries 46",routine_update,Low
+EMAIL00143,SUP0021,2024-03-28,Shipment Confirmation - PO NPO0975420,"Hi Team,
+
+This is to confirm PO NPO0975420 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Prime Industries 21",routine_update,Low
+EMAIL00144,SUP0027,2024-03-03,Notice of Price Revision,"Dear Team,
+
+Due to rising input costs (raw material and freight), we will need to revise pricing upward by 8% effective next quarter. We value the partnership and are happy to discuss volume-based mitigations.
+
+Regards,
+Metro Exports 27",price_increase,Medium
+EMAIL00145,SUP0041,2024-02-27,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 22725 units/week for the next 4 weeks. Please plan accordingly.
+
+Regards,
+Prime Industries 41",capacity_constraint,Medium
+EMAIL00146,SUP0073,2025-02-25,Shipment Confirmation - PO NPO0306613,"Hi Team,
+
+This is to confirm PO NPO0306613 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Vertex Mfg Co 73",routine_update,Low
+EMAIL00147,SUP0009,2023-04-01,Shipment Confirmation - PO NPO0305532,"Hi Team,
+
+This is to confirm PO NPO0305532 has been packed and will be dispatched as scheduled. Expected dock delivery remains within the agreed lead time. No changes to quantity or pricing.
+
+Regards,
+Globex Agencies 9",routine_update,Low
+EMAIL00148,SUP0016,2023-08-04,Slight Delay Expected - PO NPO0303876,"Dear Team,
+
+We wanted to flag that PO NPO0303876 will be delayed by approximately 15 days due to a backlog at our packing facility. We are prioritizing this order and expect no further slippage. Apologies for the inconvenience.
+
+Regards,
+Kavya Industries 16",delay_notice,Medium
+EMAIL00149,SUP0077,2024-11-18,Capacity Update for Upcoming Orders,"Hi Team,
+
+With festive-season order volumes ramping up across our customer base, our current weekly capacity is running close to full. We may need to cap incoming order volumes at 8462 units/week for the next 3 weeks. Please plan accordingly.
+
+Regards,
+Metro Exports 77",capacity_constraint,Medium
+EMAIL00150,SUP0063,2025-04-06,Quality Deviation Notice - Batch B6483,"Dear Team,
+
+We have identified a quality deviation in batch B6483, related to stitching/packaging defects picked up in our internal QC. We are holding the affected batch and will re-inspect before dispatch. We estimate a 18-day delay while we resolve this and will share root-cause findings shortly.
+
+Regards,
+Vertex Mfg Co 63",quality_issue,High

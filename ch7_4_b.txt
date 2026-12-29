@@ -1,0 +1,7 @@
+A baseline forecast had 77.4% WAPE on a 9-day test window that fell entirely inside a festival period. 
+Adding a historically-measured festival-lift multiplier (7.53x, averaged across all past festival-window 
+days for this category) brought WAPE down to 70.0%, a real but modest gain, and the corrected forecast 
+now overshoots actual demand on several days rather than undershooting. Given the year-by-year Halloween 
+lift above (11.03x in 2023, 4.11x in 2024, 4.43x in 2025), write a 3-sentence verdict for a planning 
+team meeting: is this signal worth keeping in production, what's its main remaining limitation, 
+and one concrete next step to improve on it further (without inventing new data sources not mentioned here).

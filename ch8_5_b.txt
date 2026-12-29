@@ -1,0 +1,9 @@
+At Store ST0018, 9 C-class SKUs contribute a combined 0.21% of store revenue
+while occupying 30 of 326 planogram facings. Per our assortment approach,
+before recommending delisting any SKU, check: (1) is it a single-source item
+with no substitute in the assortment, (2) is it tied to a recurring customer
+request or B2B account, (3) does its low velocity coincide with any recent
+disruption or stockout (a delisting candidate might just be a stockout
+victim, not a genuinely weak seller). Given only the revenue and facing data
+above, what would you recommend, and what additional check would you flag as
+still needed before finalizing?

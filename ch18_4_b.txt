@@ -1,0 +1,7 @@
+Write a 100-word morning exception digest for a store operations lead, using
+ONLY these four confirmed numbers: 16,905 urgent A-class reorder flags, 185
+phantom/negative inventory records needing correction, 2,082 aged/overstock
+SKU-store combinations, and 12 suppliers running more than 20% over their
+stated lead time. Prioritize what needs HUMAN attention today versus what the
+system is already handling automatically — don't just list all four numbers
+with equal weight.

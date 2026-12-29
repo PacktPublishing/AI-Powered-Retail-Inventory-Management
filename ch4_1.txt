@@ -1,0 +1,3 @@
+A store has 0 units on hand, sells an average of 12.64 units/day, and its
+supplier lead time is 14 days. What is the reorder point, and how many days of
+stock will be left when the reorder arrives if we order today?

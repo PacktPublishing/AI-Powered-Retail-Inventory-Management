@@ -1,0 +1,8 @@
+A planner asks: "Why does SKU000410 have such a high reorder point at Store
+ST0017?" You have: (1) the SKU's actual data — store_avg_daily_units 21.278,
+min_stock_units 668.1 — and (2) the retrieved policy text on how reorder
+points are calculated (lead time + safety stock, capped by MOQ/capacity).
+Answer the planner's question by explicitly citing both: the specific number
+that makes this SKU's reorder point high, and the policy rule that explains
+WHY that demand translates into this specific reorder point formula. End your
+answer with a one-line "sources: [data table], [policy document]" citation.

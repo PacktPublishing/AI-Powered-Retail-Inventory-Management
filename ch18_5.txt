@@ -1,0 +1,11 @@
+Here are the actions the agents in this chapter took or recommended: (1)
+auto-drafted a 264-unit PO for an in-stock A-class SKU (routine reorder), (2)
+recommended a markdown depth for an aged SKU, stopping short of a
+margin-negative discount, (3) auto-actioned emergency sourcing for 5 SKUs
+with a backup supplier on file, (4) routed 15 unsourced SKUs to human review
+after a supplier disruption, (5) generated a morning exception report. For
+each, classify it as Tier 1 (auto-execute, no human needed), Tier 2 (AI
+recommends, human approves), or Tier 3 (escalate to manager/director), citing
+the specific rule from Escalation_Matrix_and_AI_Guardrails.md that applies.
+Flag any action above where the right tier is genuinely ambiguous and explain
+why.

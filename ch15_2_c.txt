@@ -1,0 +1,26 @@
+Using ONLY the following retrieved policy text, do not add anything from general knowledge, answer: "What is the reorder point formula and how is safety stock calculated for A-class SKUs?"
+
+Retrieved text:
+
+[Source: Safety_Stock_Service_Level_Policy.md]
+## Constraints That Cap the Formula
+The calculated safety stock and reorder point are always capped by:
+- Supplier MOQ (never order below MOQ even if the formula suggests a smaller quantity)
+- Store backroom/shelf capacity (`max_stock_units` reflects this ceiling)
+- Supplier weekly capacity, at the network level, when many stores reorder the same SKU
+  simultaneously (e.g., ahead of a major festival)
+
+[Source: SOP_Reordering_Policy.md]
+## Reorder Trigger
+A store or DC SKU is flagged for reorder when **system on-hand falls below the SKU's reorder
+point (min_stock_units)**. Reorder points are set per store-SKU combination based on:
+- Trailing 13-week average daily demand
+- Supplier lead time (`dim_supplier.lead_time_days`) plus one standard deviation of lead-time
+  variability (`lead_time_std_days`)
+- Target service level by ABC class: **A-class SKUs 98%, B-class 95%, C-class 90%**
+
+[Source: SOP_Reordering_Policy.md]
+## Cadence
+- A-class SKUs: reviewed daily
+- B-class SKUs: reviewed twice weekly
+- C-class and Z-class (intermittent) SKUs: reviewed weekly

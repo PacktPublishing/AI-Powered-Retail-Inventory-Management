@@ -1,0 +1,8 @@
+Here is measured sell-through lift by markdown depth: 0% off -> 2% lift, 10%
+off -> 18% lift, 20% off -> 36% lift, 30% off -> 54% lift, 40% off -> 72%
+lift. This looks close to linear (roughly 1.8 points of lift per point of
+discount) across the whole range. Is a linear relationship plausible all the
+way to 40% off, or would you expect real retail elasticity to show
+diminishing returns at deep discounts? Explain what evidence in this data (or
+its absence) would tell you which is actually true here, without assuming
+textbook diminishing-returns elasticity just because that's the common pattern.

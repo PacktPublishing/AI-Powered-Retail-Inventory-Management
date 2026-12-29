@@ -1,0 +1,7 @@
+I recalculated reorder points from real sales history for 731 store-SKU combinations and 
+compared them to the system's current values. 222 combos differ by more than 50%, and every 
+single one of the 222 runs the same direction: recalculated higher than the system value, 
+never lower. I checked for new-SKU history gaps and missing supplier data as possible causes; 
+neither explains it. Before sending this list to a planner as 222 individual cases to review, 
+what's the first thing I should check, given that a gap this uniform in one direction usually 
+isn't 222 unrelated errors? Draft a 3-step triage process that starts there.

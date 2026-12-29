@@ -1,0 +1,5 @@
+Real case 2 (supplier escalation): a supplier has gone dark, affecting 20
+SKUs, 15 of which have no backup supplier on file. Show the agent
+recognizing it cannot self-resolve the 15 unsourced SKUs and routing them to
+human emergency sourcing, while still auto-actioning the 5 that DO have a
+backup.

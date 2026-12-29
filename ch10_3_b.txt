@@ -1,0 +1,6 @@
+Store ST0018 is at 17 units on hand for a SKU. Its serving DC (DC004) also has
+low on-hand (11.8 units) but has 1,028.5 units already in transit from the
+supplier and 708.1 units already in transit onward to its stores. Given this,
+is "place an emergency reorder" the right response, or something else?
+Explain what a planner should check next before escalating this as a new
+supply problem, given stock is already moving through the pipeline.

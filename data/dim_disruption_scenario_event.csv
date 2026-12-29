@@ -1,0 +1,2 @@
+scenario_id,supplier_id,supplier_name,event,disruption_start_date,disruption_end_date,recovery_observation_end_date,n_affected_skus,affected_sku_list
+DISR001,SUP0064,Suntech Agencies 64,Supplier goes dark (factory fire / force majeure) — zero deliveries,2025-03-03,2025-04-14,2025-05-14,20,"SKU000076,SKU000226,SKU000250,SKU000269,SKU000508,SKU000585,SKU000696,SKU000777,SKU001076,SKU001126,SKU001163,SKU001446,SKU001600,SKU001680,SKU001714,SKU001831,SKU001898,SKU002057,SKU002075,SKU002154"

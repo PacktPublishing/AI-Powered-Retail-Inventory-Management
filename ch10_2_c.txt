@@ -1,0 +1,5 @@
+SKU000099 has 5 units on hand at our e-commerce fulfillment node (slightly above its own 
+4.7-unit ceiling) while two stores are understocked, one of them at zero. Given a typical 
+inter-location transfer costs roughly $ 15-25 in handling/logistics regardless of quantity 
+moved, and this SKU's unit margin is small, should we execute this transfer, split it, or 
+skip it? Give your reasoning, not just a yes/no.

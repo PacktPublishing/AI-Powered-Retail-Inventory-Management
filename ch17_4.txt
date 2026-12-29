@@ -1,0 +1,10 @@
+Building on the 4-level data sensitivity classification from Chapter 3
+(Public / Internal / Confidential / Restricted), define what ACCESS
+PERMISSION each of these roles should have when an AI assistant is connected
+to live POS/ERP/WMS systems: Store Associate, Store Manager, Category
+Manager, and the AI assistant/agent itself. Be specific about the AI
+assistant's own permission level — should it have read/write access to the
+same data a Category Manager does, or should it always operate through a
+service account with narrower, explicitly-granted scopes regardless of who is
+asking it questions? Justify your answer with a concrete failure scenario it
+would prevent.

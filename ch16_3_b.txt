@@ -1,0 +1,15 @@
+{
+  "name": "Auto-Draft PO on Low Stock",
+  "nodes": [
+    {"name": "On low-stock flag", "type": "n8n-nodes-base.webhook"},
+    {"name": "Look up supplier + cost", "type": "n8n-nodes-base.merge"},
+    {"name": "Calculate order qty (case-pack rounded)", "type": "n8n-nodes-base.function"},
+    {"name": "Check Escalation Matrix tier", "type": "n8n-nodes-base.if"},
+    {"name": "Tier 1: auto-submit to supplier API", "type": "n8n-nodes-base.httpRequest"},
+    {"name": "Tier 2/3: send to approval queue", "type": "n8n-nodes-base.slack"}
+  ]
+}
+Draft a one-line Slack approval request for this auto-drafted PO: SKU000030 at Store ST0018, 
+264 units, supplier SUP0020, line total $ 121.44. State plainly that this store is down to 17 
+units on hand against a 148.1 reorder point, since that's the urgency context a human approver 
+needs before deciding whether to fast-track this approval.

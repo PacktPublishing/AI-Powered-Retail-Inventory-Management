@@ -1,0 +1,14 @@
+Write a Slack message for a daily low-stock digest.
+
+Data:
+- Total flagged A-class store-SKU combos: 16,905
+- Top stores by flagged count: ST0054 (287), ST0064 (284), ST0055 (277), ST0048 (276), ST0008 (276)
+
+Rules:
+- Under 80 words
+- Start with the total count, then name the top 2 stores
+- Do not list every store or SKU
+- End with the placeholder {link_to_full_list}
+- Use plain wording, no claims beyond the numbers given
+
+Output: only the Slack message text, nothing else.

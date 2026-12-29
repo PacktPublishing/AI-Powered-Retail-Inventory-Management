@@ -1,0 +1,10 @@
+Here is measured festival-window demand uplift by category for Brightway
+Superstores (lift = festival-window average daily units / non-festival average):
+Seasonal-Festive 7.13x, Beverages 2.84x, Apparel-Women 2.47x, Home-Decor 2.39x,
+Footwear 2.32x, Grocery-Snacks 2.27x, Home-Care 2.16x, Electronics-Accessories 2.12x,
+Apparel-Kids 1.98x, Apparel-Men 1.92x, Personal-Care 1.84x, Grocery-Staples 1.76x
+(lowest). For the top 3 and bottom 3 categories by lift, give one
+operational recommendation each for how far AHEAD of the festival window
+replenishment needs to be planned, given typical supplier lead times of 7-45
+days: categories with bigger lift need earlier, more conservative ordering
+since a stockout during a 7x demand spike is far costlier than during a 1.8x one.

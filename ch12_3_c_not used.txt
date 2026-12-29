@@ -1,0 +1,7 @@
+Classify this supplier email's risk level as Low, Medium, or High, based on
+whether it indicates a routine update, a moderate concern (delay, capacity
+constraint, price change), or a serious disruption to supply (quality
+failure, force majeure, production halt). Respond with just the risk level
+and a one-sentence justification.
+
+Email: "{raw_email_text}"

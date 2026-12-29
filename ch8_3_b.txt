@@ -1,0 +1,4 @@
+Here is a SKU's planned size curve vs. actual realized sell-through share: 
+S planned 16.0% actual 15.9%, M planned 27.0% actual 27.0%, L planned 24.3% actual 24.3%, 
+XL planned 23.5% actual 23.7%, XXL planned 9.3% actual 9.2%. Using a 3-point deviation 
+threshold, tell me which sizes (if any) warrant adjusting next season's buy curve, and in which direction.

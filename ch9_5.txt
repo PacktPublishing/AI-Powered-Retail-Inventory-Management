@@ -1,0 +1,9 @@
+A solver allocated a 2,000-unit truck capacity across 8 SKUs by giving 7 of
+them their full requested amount and cutting only the single lowest-margin SKU
+down to make the capacity constraint work, rather than giving every SKU a
+smaller, even cut. Explain why this all-or-nothing-for-the-weakest-SKU pattern
+is the mathematically correct behavior for a linear program maximizing total
+margin under one capacity constraint, in language a merchandising manager (not
+a mathematician) would find convincing — and name one real business reason
+(not captured in this simple model) why a planner might still override it and
+spread the cut around instead.

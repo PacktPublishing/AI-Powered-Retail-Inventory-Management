@@ -1,0 +1,6 @@
+For SKU000030 at Store ST0018: the demand-driven need is 263.9 units, rounding up to the 
+nearest case pack of 12 gives 264 units, but the supplier’s MOQ is 500 units, so the real 
+order has to be 500, not 264. Explain, in one paragraph for a planner with no supply chain 
+background, why we’re forced to order 500 units against a calculated need of 264 (nearly double), 
+what the carrying-cost consequence of that gap is, and one lever a category manager could pull 
+to reduce this gap over time (renegotiating MOQ, consolidating orders across stores, dual-sourcing).

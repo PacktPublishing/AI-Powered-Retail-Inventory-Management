@@ -1,0 +1,7 @@
+Before a purchase order is released to a supplier, list the checks that
+should run automatically: MOQ compliance (at the whole-PO level, since
+ordering per-store fragments volume), price/rate matches the current supplier
+agreement, requested delivery date is achievable given the supplier's stated
+lead time, and total PO value against budget approval thresholds. For each
+check, state what happens if it fails: block submission, or flag for human
+review and let it proceed.

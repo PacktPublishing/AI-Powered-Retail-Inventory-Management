@@ -1,0 +1,106 @@
+store_id,store_name,channel,format,cluster,region,state,city,sqft,open_date
+ST0001,Brightway Noida Express 001,Store,Express,Tier3-Compact,North,UP,Noida,3243,2016-10-06
+ST0002,Brightway Faridabad Supermarket 002,Store,Supermarket,Tier2-Standalone,North,Haryana,Faridabad,9537,2018-12-12
+ST0003,Brightway Bhubaneswar Express 003,Store,Express,Tier3-Compact,East,Odisha,Bhubaneswar,2506,2022-03-17
+ST0004,Brightway Bhubaneswar Hypermarket 004,Store,Hypermarket,Metro-Flagship,East,Odisha,Bhubaneswar,37303,2015-07-24
+ST0005,Brightway Raipur Supermarket 005,Store,Supermarket,Tier2-Standalone,Central,Chhattisgarh,Raipur,12254,2023-07-04
+ST0006,Brightway Patna Supermarket 006,Store,Supermarket,Metro-Standard,East,Bihar,Patna,13600,2015-05-21
+ST0007,Brightway Siliguri Supermarket 007,Store,Supermarket,Tier2-Standalone,East,West Bengal,Siliguri,12930,2022-12-07
+ST0008,Brightway Bengaluru Hypermarket 008,Store,Hypermarket,Metro-Flagship,South,Karnataka,Bengaluru,46573,2019-03-03
+ST0009,Brightway Mysuru Supermarket 009,Store,Supermarket,Tier2-Standalone,South,Karnataka,Mysuru,15557,2015-11-08
+ST0010,Brightway Kozhikode Express 010,Store,Express,Tier3-Compact,South,Kerala,Kozhikode,3745,2017-07-11
+ST0011,Brightway Hyderabad Hypermarket 011,Store,Hypermarket,Metro-Flagship,South,Telangana,Hyderabad,55818,2015-01-24
+ST0012,Brightway Jodhpur Supermarket 012,Store,Supermarket,Tier2-Standalone,West,Rajasthan,Jodhpur,14667,2019-06-06
+ST0013,Brightway Kolkata Hypermarket 013,Store,Hypermarket,Metro-Flagship,East,West Bengal,Kolkata,45990,2019-02-16
+ST0014,Brightway Raipur Supermarket 014,Store,Supermarket,Tier2-Mall,Central,Chhattisgarh,Raipur,14642,2019-11-25
+ST0015,Brightway Pune Supermarket 015,Store,Supermarket,Metro-Standard,West,Maharashtra,Pune,11318,2023-09-12
+ST0016,Brightway Indore Hypermarket 016,Store,Hypermarket,Metro-Flagship,Central,Madhya Pradesh,Indore,56391,2017-07-28
+ST0017,Brightway Bhubaneswar Supermarket 017,Store,Supermarket,Tier2-Standalone,East,Odisha,Bhubaneswar,15971,2018-07-24
+ST0018,Brightway Patna Hypermarket 018,Store,Hypermarket,Metro-Flagship,East,Bihar,Patna,43357,2015-10-16
+ST0019,Brightway Jodhpur Hypermarket 019,Store,Hypermarket,Metro-Flagship,West,Rajasthan,Jodhpur,46546,2023-03-21
+ST0020,Brightway Amritsar Supermarket 020,Store,Supermarket,Metro-Standard,North,Punjab,Amritsar,11618,2020-07-09
+ST0021,Brightway Surat Hypermarket 021,Store,Hypermarket,Metro-Flagship,West,Gujarat,Surat,37191,2018-03-18
+ST0022,Brightway Bhopal Supermarket 022,Store,Supermarket,Tier2-Standalone,Central,Madhya Pradesh,Bhopal,17345,2021-04-13
+ST0023,Brightway Surat Hypermarket 023,Store,Hypermarket,Metro-Flagship,West,Gujarat,Surat,41806,2016-02-13
+ST0024,Brightway Patna Supermarket 024,Store,Supermarket,Tier2-Mall,East,Bihar,Patna,14562,2019-01-22
+ST0025,Brightway Bhopal Supermarket 025,Store,Supermarket,Tier2-Mall,Central,Madhya Pradesh,Bhopal,15527,2020-02-13
+ST0026,Brightway Faridabad Supermarket 026,Store,Supermarket,Metro-Standard,North,Haryana,Faridabad,10153,2016-08-25
+ST0027,Brightway Hyderabad Hypermarket 027,Store,Hypermarket,Metro-Flagship,South,Telangana,Hyderabad,38613,2021-12-14
+ST0028,Brightway Amritsar Supermarket 028,Store,Supermarket,Metro-Standard,North,Punjab,Amritsar,15090,2015-03-14
+ST0029,Brightway Noida Supermarket 029,Store,Supermarket,Metro-Standard,North,UP,Noida,11310,2020-11-17
+ST0030,Brightway Bhubaneswar Supermarket 030,Store,Supermarket,Tier2-Mall,East,Odisha,Bhubaneswar,17691,2023-05-11
+ST0031,Brightway Hyderabad Supermarket 031,Store,Supermarket,Metro-Standard,South,Telangana,Hyderabad,12364,2015-02-01
+ST0032,Brightway Raipur Supermarket 032,Store,Supermarket,Metro-Standard,Central,Chhattisgarh,Raipur,15991,2016-01-16
+ST0033,Brightway Mysuru Supermarket 033,Store,Supermarket,Tier2-Standalone,South,Karnataka,Mysuru,9292,2023-01-10
+ST0034,Brightway Indore Supermarket 034,Store,Supermarket,Metro-Standard,Central,Madhya Pradesh,Indore,11719,2019-01-12
+ST0035,Brightway Raipur Express 035,Store,Express,Tier3-Compact,Central,Chhattisgarh,Raipur,2227,2020-06-12
+ST0036,Brightway Patna Express 036,Store,Express,Tier3-Compact,East,Bihar,Patna,1911,2019-09-03
+ST0037,Brightway Ludhiana Express 037,Store,Express,Tier3-Compact,North,Punjab,Ludhiana,1727,2021-07-23
+ST0038,Brightway Raipur Express 038,Store,Express,Tier3-Compact,Central,Chhattisgarh,Raipur,2673,2017-10-07
+ST0039,Brightway Noida Supermarket 039,Store,Supermarket,Metro-Standard,North,UP,Noida,16839,2018-04-30
+ST0040,Brightway Mysuru Hypermarket 040,Store,Hypermarket,Metro-Flagship,South,Karnataka,Mysuru,35797,2022-04-13
+ST0041,Brightway Bhopal Supermarket 041,Store,Supermarket,Tier2-Standalone,Central,Madhya Pradesh,Bhopal,8537,2017-06-16
+ST0042,Brightway Kozhikode Express 042,Store,Express,Tier3-Compact,South,Kerala,Kozhikode,2584,2016-04-05
+ST0043,Brightway Indore Hypermarket 043,Store,Hypermarket,Metro-Flagship,Central,Madhya Pradesh,Indore,40741,2023-06-29
+ST0044,Brightway Amritsar Supermarket 044,Store,Supermarket,Tier2-Mall,North,Punjab,Amritsar,10397,2022-01-17
+ST0045,Brightway Gurugram Hypermarket 045,Store,Hypermarket,Metro-Flagship,North,Haryana,Gurugram,53474,2019-12-21
+ST0046,Brightway Indore Supermarket 046,Store,Supermarket,Tier2-Mall,Central,Madhya Pradesh,Indore,15954,2023-05-16
+ST0047,Brightway Siliguri Hypermarket 047,Store,Hypermarket,Metro-Flagship,East,West Bengal,Siliguri,58120,2016-04-19
+ST0048,Brightway Jaipur Hypermarket 048,Store,Hypermarket,Metro-Flagship,West,Rajasthan,Jaipur,53720,2023-06-19
+ST0049,Brightway Gurugram Express 049,Store,Express,Tier3-Compact,North,Haryana,Gurugram,2668,2020-07-22
+ST0050,Brightway Jaipur Hypermarket 050,Store,Hypermarket,Metro-Flagship,West,Rajasthan,Jaipur,42198,2021-12-24
+ST0051,Brightway Kolkata Supermarket 051,Store,Supermarket,Tier2-Standalone,East,West Bengal,Kolkata,17040,2017-07-16
+ST0052,Brightway Kolkata Supermarket 052,Store,Supermarket,Tier2-Mall,East,West Bengal,Kolkata,18409,2018-12-23
+ST0053,Brightway Kolkata Supermarket 053,Store,Supermarket,Tier2-Standalone,East,West Bengal,Kolkata,19509,2022-09-22
+ST0054,Brightway Amritsar Hypermarket 054,Store,Hypermarket,Metro-Flagship,North,Punjab,Amritsar,39807,2017-09-20
+ST0055,Brightway Bhopal Hypermarket 055,Store,Hypermarket,Metro-Flagship,Central,Madhya Pradesh,Bhopal,58024,2020-01-22
+ST0056,Brightway Ludhiana Hypermarket 056,Store,Hypermarket,Metro-Flagship,North,Punjab,Ludhiana,52725,2016-07-12
+ST0057,Brightway Indore Supermarket 057,Store,Supermarket,Metro-Standard,Central,Madhya Pradesh,Indore,17938,2023-08-17
+ST0058,Brightway Patna Express 058,Store,Express,Tier3-Compact,East,Bihar,Patna,1608,2019-04-27
+ST0059,Brightway Lucknow Hypermarket 059,Store,Hypermarket,Metro-Flagship,North,UP,Lucknow,51064,2018-08-25
+ST0060,Brightway Bengaluru Supermarket 060,Store,Supermarket,Metro-Standard,South,Karnataka,Bengaluru,9119,2015-12-08
+ST0061,Brightway Amritsar Hypermarket 061,Store,Hypermarket,Metro-Flagship,North,Punjab,Amritsar,55928,2022-11-28
+ST0062,Brightway Kochi Supermarket 062,Store,Supermarket,Tier2-Mall,South,Kerala,Kochi,15395,2021-06-22
+ST0063,Brightway Noida Supermarket 063,Store,Supermarket,Tier2-Standalone,North,UP,Noida,13553,2018-05-17
+ST0064,Brightway Ahmedabad Hypermarket 064,Store,Hypermarket,Metro-Flagship,West,Gujarat,Ahmedabad,41661,2016-06-12
+ST0065,Brightway Bhubaneswar Supermarket 065,Store,Supermarket,Metro-Standard,East,Odisha,Bhubaneswar,16843,2018-10-20
+ST0066,Brightway Mysuru Supermarket 066,Store,Supermarket,Tier2-Standalone,South,Karnataka,Mysuru,18996,2019-03-19
+ST0067,Brightway Pune Express 067,Store,Express,Tier3-Compact,West,Maharashtra,Pune,3131,2016-10-09
+ST0068,Brightway Raipur Supermarket 068,Store,Supermarket,Metro-Standard,Central,Chhattisgarh,Raipur,10120,2015-04-23
+ST0069,Brightway Hyderabad Express 069,Store,Express,Tier3-Compact,South,Telangana,Hyderabad,1830,2023-05-07
+ST0070,Brightway Ahmedabad Supermarket 070,Store,Supermarket,Metro-Standard,West,Gujarat,Ahmedabad,19231,2016-03-15
+ST0071,Brightway Raipur Express 071,Store,Express,Tier3-Compact,Central,Chhattisgarh,Raipur,2612,2021-11-09
+ST0072,Brightway Raipur Express 072,Store,Express,Tier3-Compact,Central,Chhattisgarh,Raipur,3304,2020-03-03
+ST0073,Brightway New Delhi Supermarket 073,Store,Supermarket,Metro-Standard,North,Delhi,New Delhi,14779,2020-01-06
+ST0074,Brightway Bhubaneswar Supermarket 074,Store,Supermarket,Tier2-Standalone,East,Odisha,Bhubaneswar,17590,2019-04-24
+ST0075,Brightway Hyderabad Express 075,Store,Express,Tier3-Compact,South,Telangana,Hyderabad,3464,2016-01-10
+ST0076,Brightway Pune Supermarket 076,Store,Supermarket,Tier2-Standalone,West,Maharashtra,Pune,10499,2021-05-26
+ST0077,Brightway Hyderabad Supermarket 077,Store,Supermarket,Metro-Standard,South,Telangana,Hyderabad,17542,2019-08-31
+ST0078,Brightway Chennai Hypermarket 078,Store,Hypermarket,Metro-Flagship,South,Tamil Nadu,Chennai,37156,2018-11-02
+ST0079,Brightway Ahmedabad Supermarket 079,Store,Supermarket,Tier2-Standalone,West,Gujarat,Ahmedabad,12329,2020-05-14
+ST0080,Brightway Kolkata Express 080,Store,Express,Tier3-Compact,East,West Bengal,Kolkata,3615,2023-05-02
+ST0081,Brightway Kolkata Supermarket 081,Store,Supermarket,Metro-Standard,East,West Bengal,Kolkata,13738,2015-04-14
+ST0082,Brightway Ahmedabad Supermarket 082,Store,Supermarket,Tier2-Standalone,West,Gujarat,Ahmedabad,11544,2019-01-07
+ST0083,Brightway Chennai Express 083,Store,Express,Tier3-Compact,South,Tamil Nadu,Chennai,3453,2019-10-10
+ST0084,Brightway Amritsar Express 084,Store,Express,Tier3-Compact,North,Punjab,Amritsar,3444,2022-05-02
+ST0085,Brightway New Delhi Express 085,Store,Express,Tier3-Compact,North,Delhi,New Delhi,1841,2020-09-11
+ST0086,Brightway Nagpur Hypermarket 086,Store,Hypermarket,Metro-Flagship,West,Maharashtra,Nagpur,57425,2018-12-21
+ST0087,Brightway Kanpur Hypermarket 087,Store,Hypermarket,Metro-Flagship,North,UP,Kanpur,35364,2020-10-01
+ST0088,Brightway Indore Hypermarket 088,Store,Hypermarket,Metro-Flagship,Central,Madhya Pradesh,Indore,35135,2023-08-03
+ST0089,Brightway Raipur Express 089,Store,Express,Tier3-Compact,Central,Chhattisgarh,Raipur,1643,2020-11-11
+ST0090,Brightway Raipur Supermarket 090,Store,Supermarket,Tier2-Mall,Central,Chhattisgarh,Raipur,17837,2018-11-29
+ST0091,Brightway Ludhiana Hypermarket 091,Store,Hypermarket,Metro-Flagship,North,Punjab,Ludhiana,52434,2021-07-12
+ST0092,Brightway Bhubaneswar Express 092,Store,Express,Tier3-Compact,East,Odisha,Bhubaneswar,3533,2021-06-08
+ST0093,Brightway New Delhi Supermarket 093,Store,Supermarket,Tier2-Standalone,North,Delhi,New Delhi,19762,2020-05-10
+ST0094,Brightway Kolkata Hypermarket 094,Store,Hypermarket,Metro-Flagship,East,West Bengal,Kolkata,50407,2019-01-08
+ST0095,Brightway Ahmedabad Hypermarket 095,Store,Hypermarket,Metro-Flagship,West,Gujarat,Ahmedabad,54256,2023-08-03
+ST0096,Brightway Bhubaneswar Supermarket 096,Store,Supermarket,Tier2-Mall,East,Odisha,Bhubaneswar,14868,2016-04-09
+ST0097,Brightway Kozhikode Supermarket 097,Store,Supermarket,Tier2-Mall,South,Kerala,Kozhikode,11089,2018-11-17
+ST0098,Brightway Indore Supermarket 098,Store,Supermarket,Tier2-Mall,Central,Madhya Pradesh,Indore,13690,2016-01-17
+ST0099,Brightway Bhopal Supermarket 099,Store,Supermarket,Tier2-Mall,Central,Madhya Pradesh,Bhopal,17426,2018-07-06
+ST0100,Brightway Jaipur Supermarket 100,Store,Supermarket,Metro-Standard,West,Rajasthan,Jaipur,15059,2017-10-11
+DC001,Brightway DC Gurugram,DC,Distribution Center,DC,North,Haryana,Gurugram,380114,2014-06-01
+DC002,Brightway DC Bengaluru,DC,Distribution Center,DC,South,Karnataka,Bengaluru,159014,2014-06-01
+DC003,Brightway DC Bhiwandi,DC,Distribution Center,DC,West,Maharashtra,Bhiwandi,224667,2014-06-01
+DC004,Brightway DC Kolkata,DC,Distribution Center,DC,East,West Bengal,Kolkata,254600,2014-06-01
+ECOM01,Brightway E-Commerce Fulfillment,E-commerce,Dark Store / Fulfillment,Ecom,National,Maharashtra,Mumbai,60000,2019-04-01

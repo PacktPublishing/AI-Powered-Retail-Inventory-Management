@@ -1,0 +1,7 @@
+I measured weather-demand correlations across Brightway's full category list: every one of
+ twelve categories is negatively correlated with temperature, ranging from -0.011 (Personal-Care)
+  to -0.190 (Seasonal-Festive), and festival promotions cluster heavily in the cooler months
+   (27 in August alone, none from April to July). Given that pattern, is a weather 
+   feed the right fix here, or is this a calendar confound that a weather feature would just 
+   be absorbing by proxy? Recommend what's actually worth building, and explicitly say if the 
+   answer is "fix the calendar feature first, not the weather feature."

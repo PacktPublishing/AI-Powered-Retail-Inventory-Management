@@ -1,0 +1,8 @@
+Explain RAG (Retrieval-Augmented Generation) to a retail inventory planner
+with no AI background, using this concrete example: a planner asks "why did
+the system recommend delisting this SKU?" Contrast what happens WITHOUT RAG
+(the AI guesses or gives a generic answer) versus WITH RAG (the AI retrieves
+the actual assortment policy document and the SKU's real revenue/facing data,
+then answers grounded in both). End with why this matters more for inventory
+planning specifically than for general chat — planners need answers
+traceable to a real policy and real numbers, not a plausible-sounding one.

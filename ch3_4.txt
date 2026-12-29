@@ -1,0 +1,6 @@
+Create a decision flowchart (as a numbered decision tree, not a diagram) for a
+retail inventory planner deciding whether a given task should be done in:
+(a) Excel with formulas, (b) a no-code automation tool like n8n, (c) a Python
+script, or (d) an AI agent with guardrails. Base the decision on: how often the
+task repeats, how many systems it needs to touch, and how much judgment vs.
+pure rule-following it requires. Give one Brightway example for each of the four.

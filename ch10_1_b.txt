@@ -1,0 +1,8 @@
+I'm allocating 1,000 initial units of a new Footwear SKU across 56 stores,
+weighted by each store's expected daily demand. The top 8 stores by allocation
+are a mix of Hypermarket, Supermarket, and Express formats — notably one
+Express store outranks several Hypermarkets. Before I approve this allocation,
+what 2-3 checks should I run to make sure demand-weighted allocation isn't
+quietly starving small-format stores that still need a MINIMUM viable
+quantity to merchandise the product properly, even if their weighted share
+would round to less than that?

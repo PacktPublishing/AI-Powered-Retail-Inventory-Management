@@ -1,0 +1,7 @@
+Map the following six-stage loop onto this specific scenario: "SKU000030 at
+Store ST0018 is currently at 0 units on hand, already out of stock, against a
+reorder point of 148.1, with a 14-day supplier lead time." For each stage —
+Sense, Forecast, Decide, Validate, Act, Learn — give one concrete sentence of
+what happens at that stage for this SKU, who or what (human/AI/system)
+performs it, and what data it reads or writes. Output as a 6-row table with
+columns: Stage | What happens | Performed by | Data touched.

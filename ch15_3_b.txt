@@ -1,0 +1,8 @@
+Given these table schemas:
+- assortment(store_id, sku_id, store_avg_daily_units, min_stock_units, max_stock_units, case_pack, planogram_facings)
+- items(sku_id, category, subcategory, abc_class, xyz_class, unit_cost, unit_retail_price, ...)
+- stores(store_id, region, city, format, cluster, ...)
+
+Write a SQL query to answer: "Which stores in the East region carry Beverages
+SKUs with the highest reorder points?" Return store_id, region, city, sku_id,
+and the reorder point, limited to the top 5.

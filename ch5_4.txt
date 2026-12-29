@@ -1,0 +1,17 @@
+Here is a list of store-SKU combinations flagged with a system-vs-physical
+inventory mismatch:
+
+date         store_id   sku_id       on_hand_system   on_hand_physical   mismatch
+2023-07-26   ST0040     SKU000148    -2.0             2.0                4.0
+2023-12-30   ST0018     SKU001848    -7.0             3.0                10.0
+2024-03-03   ST0040     SKU001465    -5.0             0.0                5.0
+2024-05-30   ST0040     SKU000729     1.0             4.0                3.0
+2024-07-04   ECOM01     SKU001024    22.0             32.0               10.0
+2024-07-27   ST0034     SKU000624    -4.0             1.0                5.0
+2024-11-05   ECOM01     SKU001848    12.0             19.0               7.0
+2025-12-26   ST0099     SKU001229    15.0             4.0                11.0
+
+Per our Cycle Count SOP, negative system inventory is always a phantom-inventory
+data error (never real stock loss) and must be corrected within 48 hours. For
+each row, tell me: is this negative (definitely phantom, needs immediate fix)
+or just a variance (route to the standard shrink-investigation workflow instead)?

@@ -1,0 +1,9 @@
+I flagged 2,082 store-SKU combinations network-wide as sitting above 2.5x
+their own typical on-hand level, worth $3,000,000 in tied-up inventory,
+concentrated in Apparel and Electronics-Accessories. Per our Markdown Policy,
+aging thresholds are 12 weeks for Apparel/Footwear/Home-Decor and 8 weeks for
+Grocery/Beverages/Personal-Care/Home-Care. Given this flag is based on
+relative stock level, not actual weeks-of-cover, what additional data would I
+need to confirm which of these 2,082 combos have ACTUALLY crossed their SOP
+aging threshold versus which are just naturally high-variance SKUs sitting on
+a normal restock?

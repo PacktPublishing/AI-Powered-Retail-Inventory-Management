@@ -1,0 +1,4 @@
+I'm about to clean a raw retail POS export with columns date, store_id, sku_id,
+units_sold, unit_price, revenue, on_hand_physical, on_hand_system. Before I
+show you the data, list the top 6 data quality issues you'd expect to find in
+a real-world retail export like this, and a one-line rule for detecting each one.

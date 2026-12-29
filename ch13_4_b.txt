@@ -1,0 +1,8 @@
+I have 24,000 customer return records with free-text reason codes.
+Category-level analysis didn't surface a meaningful pattern (reason rates
+were flat across categories). Suggest 3 alternative ways to slice this data
+that could reveal a genuine actionable pattern instead — e.g. by specific SKU
+(a single problem product rather than a whole category), by store (a process
+issue at one location), or by time trend (a reason code becoming more common
+recently, which raw category rates would hide). For each, name what a
+concerning finding would look like.

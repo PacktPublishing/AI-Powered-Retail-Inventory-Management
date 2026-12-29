@@ -1,0 +1,6 @@
+Extract structured attributes from this messy vendor product description.
+Return ONLY valid JSON in this exact shape: {"color": "<string or null>",
+"size": "<string or null>", "material": "<string or null>"}. If an attribute
+is not mentioned or unclear, use null - do not guess.
+
+Product text: "BrandQ Appa.n-Sub1 clr-Bei szXXL Synt"

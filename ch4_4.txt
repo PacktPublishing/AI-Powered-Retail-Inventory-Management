@@ -1,0 +1,9 @@
+Here is this week's data for SKU SKU000030 at Store ST0018:
+- Reorder point: 148.1 units | Max stock: 280.9 units | Case pack: 12
+- Last 14 days of units sold: 5, 5, 17, 16, 12, 14, 10, 5, 8, 16, 9, 9, 5, 14
+- Current on-hand: 17 units
+
+Using ONLY this data, tell me: (1) the trailing-14-day average daily demand,
+(2) whether current on-hand is below the stated reorder point, (3) if a
+reorder is needed, what quantity, rounded up to the nearest case pack of 12.
+Show your arithmetic.

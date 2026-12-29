@@ -1,0 +1,8 @@
+Supplier Suntech Agencies 64 has gone dark — a factory incident has halted
+production with no committed resumption date, and per our Force Majeure
+process we've frozen all new POs to them. 20 SKUs across our full store
+network source primarily from this supplier. Draft a 4-sentence
+incident-opening brief for the planning team: what happened, what's frozen,
+what we don't know yet, and what the team should NOT do (place emergency
+reorders with this supplier, assume a resumption date) until more information
+comes in.

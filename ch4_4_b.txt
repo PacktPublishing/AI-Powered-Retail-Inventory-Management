@@ -1,0 +1,5 @@
+I need an Excel formula, not a manual answer: given on-hand in cell D2,
+reorder point in C2, max stock in E2, and case pack size in F2, write ONE
+formula that returns the order quantity (0 if no reorder needed, otherwise the
+amount needed to reach max stock, rounded up to the nearest case pack
+multiple).

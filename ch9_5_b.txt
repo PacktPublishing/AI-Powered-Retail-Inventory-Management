@@ -1,0 +1,8 @@
+This order-allocation model only considers margin-per-unit and truck
+capacity. List 4 real constraints or business considerations it currently
+ignores that could change the recommended order in practice (e.g. a customer
+commitment on the low-margin SKU that just got cut to zero headroom, a
+supplier relationship to protect, shelf space beyond just truck capacity, an
+upcoming markdown that would make overordering the high-margin SKUs costly).
+For each, suggest whether it's better handled by adding a new constraint to
+the solver, or left as a human override step after the solver runs.

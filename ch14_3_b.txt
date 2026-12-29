@@ -1,0 +1,7 @@
+Of 20 SKUs affected by a supplier going dark, only 5 have a pre-qualified
+backup supplier already on file; 15 have none. Given limited
+category-management bandwidth to run emergency sourcing, and that we also
+know which stores have the longest on-hand runway before stocking out,
+propose a prioritization order for the 15 unsourced SKUs: what factors should
+determine which gets emergency-sourcing attention FIRST versus which can
+reasonably wait.

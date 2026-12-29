@@ -1,0 +1,106 @@
+store_id,store_name,channel,format,cluster,region,state,city,sqft,open_date
+ST0001,Brightway Saint Paul Express 001,Store,Express,Tier3-Compact,North,Minnesota,Saint Paul,3243,2016-10-06
+ST0002,Brightway Detroit Supermarket 002,Store,Supermarket,Tier2-Standalone,North,Michigan,Detroit,9537,2018-12-12
+ST0003,Brightway Boston Express 003,Store,Express,Tier3-Compact,East,Massachusetts,Boston,2506,2022-03-17
+ST0004,Brightway Boston Hypermarket 004,Store,Hypermarket,Metro-Flagship,East,Massachusetts,Boston,37303,2015-07-24
+ST0005,Brightway Indianapolis Supermarket 005,Store,Supermarket,Tier2-Standalone,Central,Indiana,Indianapolis,12254,2023-07-04
+ST0006,Brightway Philadelphia Supermarket 006,Store,Supermarket,Metro-Standard,East,Pennsylvania,Philadelphia,13600,2015-05-21
+ST0007,Brightway Baltimore Supermarket 007,Store,Supermarket,Tier2-Standalone,East,Maryland,Baltimore,12930,2022-12-07
+ST0008,Brightway Atlanta Hypermarket 008,Store,Hypermarket,Metro-Flagship,South,Georgia,Atlanta,46573,2019-03-03
+ST0009,Brightway Charlotte Supermarket 009,Store,Supermarket,Tier2-Standalone,South,North Carolina,Charlotte,15557,2015-11-08
+ST0010,Brightway Orlando Express 010,Store,Express,Tier3-Compact,South,Florida,Orlando,3745,2017-07-11
+ST0011,Brightway Dallas Hypermarket 011,Store,Hypermarket,Metro-Flagship,South,Texas,Dallas,55818,2015-01-24
+ST0012,Brightway Denver Supermarket 012,Store,Supermarket,Tier2-Standalone,West,Colorado,Denver,14667,2019-06-06
+ST0013,Brightway New York Hypermarket 013,Store,Hypermarket,Metro-Flagship,East,New York,New York,45990,2019-02-16
+ST0014,Brightway Indianapolis Supermarket 014,Store,Supermarket,Tier2-Mall,Central,Indiana,Indianapolis,14642,2019-11-25
+ST0015,Brightway San Diego Supermarket 015,Store,Supermarket,Metro-Standard,West,California,San Diego,11318,2023-09-12
+ST0016,Brightway Chicago Hypermarket 016,Store,Hypermarket,Metro-Flagship,Central,Illinois,Chicago,56391,2017-07-28
+ST0017,Brightway Boston Supermarket 017,Store,Supermarket,Tier2-Standalone,East,Massachusetts,Boston,15971,2018-07-24
+ST0018,Brightway Philadelphia Hypermarket 018,Store,Hypermarket,Metro-Flagship,East,Pennsylvania,Philadelphia,43357,2015-10-16
+ST0019,Brightway Denver Hypermarket 019,Store,Hypermarket,Metro-Flagship,West,Colorado,Denver,46546,2023-03-21
+ST0020,Brightway Minneapolis Supermarket 020,Store,Supermarket,Metro-Standard,North,Minnesota,Minneapolis,11618,2020-07-09
+ST0021,Brightway Seattle Hypermarket 021,Store,Hypermarket,Metro-Flagship,West,Washington,Seattle,37191,2018-03-18
+ST0022,Brightway Columbus Supermarket 022,Store,Supermarket,Tier2-Standalone,Central,Ohio,Columbus,17345,2021-04-13
+ST0023,Brightway Seattle Hypermarket 023,Store,Hypermarket,Metro-Flagship,West,Washington,Seattle,41806,2016-02-13
+ST0024,Brightway Philadelphia Supermarket 024,Store,Supermarket,Tier2-Mall,East,Pennsylvania,Philadelphia,14562,2019-01-22
+ST0025,Brightway Columbus Supermarket 025,Store,Supermarket,Tier2-Mall,Central,Ohio,Columbus,15527,2020-02-13
+ST0026,Brightway Detroit Supermarket 026,Store,Supermarket,Metro-Standard,North,Michigan,Detroit,10153,2016-08-25
+ST0027,Brightway Dallas Hypermarket 027,Store,Hypermarket,Metro-Flagship,South,Texas,Dallas,38613,2021-12-14
+ST0028,Brightway Minneapolis Supermarket 028,Store,Supermarket,Metro-Standard,North,Minnesota,Minneapolis,15090,2015-03-14
+ST0029,Brightway Saint Paul Supermarket 029,Store,Supermarket,Metro-Standard,North,Minnesota,Saint Paul,11310,2020-11-17
+ST0030,Brightway Boston Supermarket 030,Store,Supermarket,Tier2-Mall,East,Massachusetts,Boston,17691,2023-05-11
+ST0031,Brightway Dallas Supermarket 031,Store,Supermarket,Metro-Standard,South,Texas,Dallas,12364,2015-02-01
+ST0032,Brightway Indianapolis Supermarket 032,Store,Supermarket,Metro-Standard,Central,Indiana,Indianapolis,15991,2016-01-16
+ST0033,Brightway Charlotte Supermarket 033,Store,Supermarket,Tier2-Standalone,South,North Carolina,Charlotte,9292,2023-01-10
+ST0034,Brightway Chicago Supermarket 034,Store,Supermarket,Metro-Standard,Central,Illinois,Chicago,11719,2019-01-12
+ST0035,Brightway Indianapolis Express 035,Store,Express,Tier3-Compact,Central,Indiana,Indianapolis,2227,2020-06-12
+ST0036,Brightway Philadelphia Express 036,Store,Express,Tier3-Compact,East,Pennsylvania,Philadelphia,1911,2019-09-03
+ST0037,Brightway Madison Express 037,Store,Express,Tier3-Compact,North,Wisconsin,Madison,1727,2021-07-23
+ST0038,Brightway Indianapolis Express 038,Store,Express,Tier3-Compact,Central,Indiana,Indianapolis,2673,2017-10-07
+ST0039,Brightway Saint Paul Supermarket 039,Store,Supermarket,Metro-Standard,North,Minnesota,Saint Paul,16839,2018-04-30
+ST0040,Brightway Charlotte Hypermarket 040,Store,Hypermarket,Metro-Flagship,South,North Carolina,Charlotte,35797,2022-04-13
+ST0041,Brightway Columbus Supermarket 041,Store,Supermarket,Tier2-Standalone,Central,Ohio,Columbus,8537,2017-06-16
+ST0042,Brightway Orlando Express 042,Store,Express,Tier3-Compact,South,Florida,Orlando,2584,2016-04-05
+ST0043,Brightway Chicago Hypermarket 043,Store,Hypermarket,Metro-Flagship,Central,Illinois,Chicago,40741,2023-06-29
+ST0044,Brightway Minneapolis Supermarket 044,Store,Supermarket,Tier2-Mall,North,Minnesota,Minneapolis,10397,2022-01-17
+ST0045,Brightway Milwaukee Hypermarket 045,Store,Hypermarket,Metro-Flagship,North,Wisconsin,Milwaukee,53474,2019-12-21
+ST0046,Brightway Chicago Supermarket 046,Store,Supermarket,Tier2-Mall,Central,Illinois,Chicago,15954,2023-05-16
+ST0047,Brightway Baltimore Hypermarket 047,Store,Hypermarket,Metro-Flagship,East,Maryland,Baltimore,58120,2016-04-19
+ST0048,Brightway Phoenix Hypermarket 048,Store,Hypermarket,Metro-Flagship,West,Arizona,Phoenix,53720,2023-06-19
+ST0049,Brightway Milwaukee Express 049,Store,Express,Tier3-Compact,North,Wisconsin,Milwaukee,2668,2020-07-22
+ST0050,Brightway Phoenix Hypermarket 050,Store,Hypermarket,Metro-Flagship,West,Arizona,Phoenix,42198,2021-12-24
+ST0051,Brightway New York Supermarket 051,Store,Supermarket,Tier2-Standalone,East,New York,New York,17040,2017-07-16
+ST0052,Brightway New York Supermarket 052,Store,Supermarket,Tier2-Mall,East,New York,New York,18409,2018-12-23
+ST0053,Brightway New York Supermarket 053,Store,Supermarket,Tier2-Standalone,East,New York,New York,19509,2022-09-22
+ST0054,Brightway Minneapolis Hypermarket 054,Store,Hypermarket,Metro-Flagship,North,Minnesota,Minneapolis,39807,2017-09-20
+ST0055,Brightway Columbus Hypermarket 055,Store,Hypermarket,Metro-Flagship,Central,Ohio,Columbus,58024,2020-01-22
+ST0056,Brightway Madison Hypermarket 056,Store,Hypermarket,Metro-Flagship,North,Wisconsin,Madison,52725,2016-07-12
+ST0057,Brightway Chicago Supermarket 057,Store,Supermarket,Metro-Standard,Central,Illinois,Chicago,17938,2023-08-17
+ST0058,Brightway Philadelphia Express 058,Store,Express,Tier3-Compact,East,Pennsylvania,Philadelphia,1608,2019-04-27
+ST0059,Brightway Cleveland Hypermarket 059,Store,Hypermarket,Metro-Flagship,North,Ohio,Cleveland,51064,2018-08-25
+ST0060,Brightway Atlanta Supermarket 060,Store,Supermarket,Metro-Standard,South,Georgia,Atlanta,9119,2015-12-08
+ST0061,Brightway Minneapolis Hypermarket 061,Store,Hypermarket,Metro-Flagship,North,Minnesota,Minneapolis,55928,2022-11-28
+ST0062,Brightway Miami Supermarket 062,Store,Supermarket,Tier2-Mall,South,Florida,Miami,15395,2021-06-22
+ST0063,Brightway Saint Paul Supermarket 063,Store,Supermarket,Tier2-Standalone,North,Minnesota,Saint Paul,13553,2018-05-17
+ST0064,Brightway Los Angeles Hypermarket 064,Store,Hypermarket,Metro-Flagship,West,California,Los Angeles,41661,2016-06-12
+ST0065,Brightway Boston Supermarket 065,Store,Supermarket,Metro-Standard,East,Massachusetts,Boston,16843,2018-10-20
+ST0066,Brightway Charlotte Supermarket 066,Store,Supermarket,Tier2-Standalone,South,North Carolina,Charlotte,18996,2019-03-19
+ST0067,Brightway San Diego Express 067,Store,Express,Tier3-Compact,West,California,San Diego,3131,2016-10-09
+ST0068,Brightway Indianapolis Supermarket 068,Store,Supermarket,Metro-Standard,Central,Indiana,Indianapolis,10120,2015-04-23
+ST0069,Brightway Dallas Express 069,Store,Express,Tier3-Compact,South,Texas,Dallas,1830,2023-05-07
+ST0070,Brightway Los Angeles Supermarket 070,Store,Supermarket,Metro-Standard,West,California,Los Angeles,19231,2016-03-15
+ST0071,Brightway Indianapolis Express 071,Store,Express,Tier3-Compact,Central,Indiana,Indianapolis,2612,2021-11-09
+ST0072,Brightway Indianapolis Express 072,Store,Express,Tier3-Compact,Central,Indiana,Indianapolis,3304,2020-03-03
+ST0073,Brightway Pittsburgh Supermarket 073,Store,Supermarket,Metro-Standard,North,Pennsylvania,Pittsburgh,14779,2020-01-06
+ST0074,Brightway Boston Supermarket 074,Store,Supermarket,Tier2-Standalone,East,Massachusetts,Boston,17590,2019-04-24
+ST0075,Brightway Dallas Express 075,Store,Express,Tier3-Compact,South,Texas,Dallas,3464,2016-01-10
+ST0076,Brightway San Diego Supermarket 076,Store,Supermarket,Tier2-Standalone,West,California,San Diego,10499,2021-05-26
+ST0077,Brightway Dallas Supermarket 077,Store,Supermarket,Metro-Standard,South,Texas,Dallas,17542,2019-08-31
+ST0078,Brightway Houston Hypermarket 078,Store,Hypermarket,Metro-Flagship,South,Texas,Houston,37156,2018-11-02
+ST0079,Brightway Los Angeles Supermarket 079,Store,Supermarket,Tier2-Standalone,West,California,Los Angeles,12329,2020-05-14
+ST0080,Brightway New York Express 080,Store,Express,Tier3-Compact,East,New York,New York,3615,2023-05-02
+ST0081,Brightway New York Supermarket 081,Store,Supermarket,Metro-Standard,East,New York,New York,13738,2015-04-14
+ST0082,Brightway Los Angeles Supermarket 082,Store,Supermarket,Tier2-Standalone,West,California,Los Angeles,11544,2019-01-07
+ST0083,Brightway Houston Express 083,Store,Express,Tier3-Compact,South,Texas,Houston,3453,2019-10-10
+ST0084,Brightway Minneapolis Express 084,Store,Express,Tier3-Compact,North,Minnesota,Minneapolis,3444,2022-05-02
+ST0085,Brightway Pittsburgh Express 085,Store,Express,Tier3-Compact,North,Pennsylvania,Pittsburgh,1841,2020-09-11
+ST0086,Brightway Portland Hypermarket 086,Store,Hypermarket,Metro-Flagship,West,Oregon,Portland,57425,2018-12-21
+ST0087,Brightway Buffalo Hypermarket 087,Store,Hypermarket,Metro-Flagship,North,New York,Buffalo,35364,2020-10-01
+ST0088,Brightway Chicago Hypermarket 088,Store,Hypermarket,Metro-Flagship,Central,Illinois,Chicago,35135,2023-08-03
+ST0089,Brightway Indianapolis Express 089,Store,Express,Tier3-Compact,Central,Indiana,Indianapolis,1643,2020-11-11
+ST0090,Brightway Indianapolis Supermarket 090,Store,Supermarket,Tier2-Mall,Central,Indiana,Indianapolis,17837,2018-11-29
+ST0091,Brightway Madison Hypermarket 091,Store,Hypermarket,Metro-Flagship,North,Wisconsin,Madison,52434,2021-07-12
+ST0092,Brightway Boston Express 092,Store,Express,Tier3-Compact,East,Massachusetts,Boston,3533,2021-06-08
+ST0093,Brightway Pittsburgh Supermarket 093,Store,Supermarket,Tier2-Standalone,North,Pennsylvania,Pittsburgh,19762,2020-05-10
+ST0094,Brightway New York Hypermarket 094,Store,Hypermarket,Metro-Flagship,East,New York,New York,50407,2019-01-08
+ST0095,Brightway Los Angeles Hypermarket 095,Store,Hypermarket,Metro-Flagship,West,California,Los Angeles,54256,2023-08-03
+ST0096,Brightway Boston Supermarket 096,Store,Supermarket,Tier2-Mall,East,Massachusetts,Boston,14868,2016-04-09
+ST0097,Brightway Orlando Supermarket 097,Store,Supermarket,Tier2-Mall,South,Florida,Orlando,11089,2018-11-17
+ST0098,Brightway Chicago Supermarket 098,Store,Supermarket,Tier2-Mall,Central,Illinois,Chicago,13690,2016-01-17
+ST0099,Brightway Columbus Supermarket 099,Store,Supermarket,Tier2-Mall,Central,Ohio,Columbus,17426,2018-07-06
+ST0100,Brightway Phoenix Supermarket 100,Store,Supermarket,Metro-Standard,West,Arizona,Phoenix,15059,2017-10-11
+DC001,Brightway DC Milwaukee,DC,Distribution Center,DC,North,Wisconsin,Milwaukee,380114,2014-06-01
+DC002,Brightway DC Atlanta,DC,Distribution Center,DC,South,Georgia,Atlanta,159014,2014-06-01
+DC003,Brightway DC Newark,DC,Distribution Center,DC,West,New Jersey,Newark,224667,2014-06-01
+DC004,Brightway DC New York,DC,Distribution Center,DC,East,New York,New York,254600,2014-06-01
+ECOM01,Brightway E-Commerce Fulfillment,E-commerce,Dark Store / Fulfillment,Ecom,National,New Jersey,Jersey City,60000,2019-04-01

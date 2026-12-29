@@ -1,0 +1,10 @@
+Explain the difference between a traditional REST API integration and MCP
+(Model Context Protocol) to a retail operations audience with no software
+engineering background. Use this example: an AI assistant needs to check a
+SKU's current stock level in the ERP system. Walk through what a developer
+has to build for the REST API version (an endpoint, authentication, a custom
+integration per AI tool) versus the MCP version (a standard interface any
+MCP-compatible AI client can use without custom integration work). Be honest
+about MCP's current limitation: it needs the ERP vendor (or a middleware
+layer) to actually expose an MCP server — it's not automatic just because MCP
+exists.

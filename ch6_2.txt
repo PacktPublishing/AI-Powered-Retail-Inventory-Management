@@ -1,0 +1,6 @@
+A retailer already has a statistical forecasting model producing a number for
+every SKU every week. List 5 concrete tasks around that forecast that a GenAI
+layer can do which the forecasting model itself cannot: e.g. explaining WHY a
+forecast changed, flagging when a forecast conflicts with known context (a
+promo, a competitor closing, a stockout period in the history), or translating
+"MAPE dropped 3 points" into a sentence a store manager understands. 

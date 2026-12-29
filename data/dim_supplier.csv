@@ -1,0 +1,81 @@
+supplier_id,supplier_name,region,lead_time_days,lead_time_std_days,moq_units,weekly_capacity_units,reliability_score,payment_terms_days
+SUP0001,Prime Industries 1,East,7,2.3,1000,9374,0.75,45
+SUP0002,Apex Exports 2,North,18,3.2,2500,18916,0.95,45
+SUP0003,Vertex Mfg Co 3,East,10,2.6,2500,3943,0.99,60
+SUP0004,Suntech Agencies 4,Central,14,4.5,50,35824,0.84,15
+SUP0005,Anand Traders 5,East,14,4.0,500,38714,0.93,15
+SUP0006,Kavya Industries 6,Central,21,4.3,100,12686,0.98,15
+SUP0007,Metro Exports 7,West,10,1.7,1000,14946,0.99,45
+SUP0008,Bharat Mfg Co 8,South,30,5.5,100,58198,0.82,45
+SUP0009,Globex Agencies 9,East,30,4.2,50,51875,0.75,60
+SUP0010,Nova Traders 10,Central,30,7.9,100,6280,0.88,15
+SUP0011,Prime Industries 11,Central,30,3.4,100,8062,0.74,45
+SUP0012,Apex Exports 12,Central,30,9.2,1000,4538,0.78,30
+SUP0013,Vertex Mfg Co 13,West,30,3.6,50,36604,0.82,45
+SUP0014,Suntech Agencies 14,East,14,3.3,2500,2229,0.98,60
+SUP0015,Anand Traders 15,North,21,5.4,500,10573,0.74,30
+SUP0016,Kavya Industries 16,West,18,2.3,1000,46376,0.92,15
+SUP0017,Metro Exports 17,East,18,5.0,50,31262,0.79,30
+SUP0018,Bharat Mfg Co 18,Central,14,3.5,250,29708,0.95,45
+SUP0019,Globex Agencies 19,Central,18,3.2,50,5083,0.74,60
+SUP0020,Nova Traders 20,East,14,2.5,500,44093,0.75,60
+SUP0021,Prime Industries 21,South,18,4.1,50,59888,0.8,30
+SUP0022,Apex Exports 22,West,30,7.3,50,31622,0.83,15
+SUP0023,Vertex Mfg Co 23,North,30,3.5,2500,14783,0.76,45
+SUP0024,Suntech Agencies 24,South,30,9.7,100,25669,0.96,15
+SUP0025,Anand Traders 25,Central,21,6.3,1000,34350,0.98,45
+SUP0026,Kavya Industries 26,East,14,2.5,100,4633,0.74,60
+SUP0027,Metro Exports 27,South,21,3.7,250,25500,0.79,15
+SUP0028,Bharat Mfg Co 28,North,10,2.0,1000,3283,0.97,45
+SUP0029,Globex Agencies 29,South,10,3.2,1000,16866,0.92,60
+SUP0030,Nova Traders 30,West,7,1.9,500,8014,0.8,45
+SUP0031,Prime Industries 31,North,10,2.5,50,26426,0.9,15
+SUP0032,Apex Exports 32,Central,10,1.2,1000,11939,0.82,15
+SUP0033,Vertex Mfg Co 33,North,18,5.7,1000,2370,0.77,60
+SUP0034,Suntech Agencies 34,North,14,3.1,1000,29807,0.81,30
+SUP0035,Anand Traders 35,South,18,3.2,1000,16941,0.88,15
+SUP0036,Kavya Industries 36,East,14,1.4,1000,15250,0.93,30
+SUP0037,Metro Exports 37,South,7,1.5,1000,29822,0.9,30
+SUP0038,Bharat Mfg Co 38,West,18,6.1,50,29591,0.81,30
+SUP0039,Globex Agencies 39,East,7,2.3,50,6134,0.72,60
+SUP0040,Nova Traders 40,North,10,2.4,2500,38842,0.82,45
+SUP0041,Prime Industries 41,North,18,2.7,500,33433,0.78,60
+SUP0042,Apex Exports 42,West,30,6.2,50,21136,0.79,30
+SUP0043,Vertex Mfg Co 43,West,10,2.0,50,4019,0.84,45
+SUP0044,Suntech Agencies 44,North,30,5.4,2500,26456,0.95,60
+SUP0045,Anand Traders 45,West,18,2.7,2500,44653,0.97,15
+SUP0046,Kavya Industries 46,North,30,8.4,500,8769,0.82,15
+SUP0047,Metro Exports 47,West,7,2.0,2500,55754,0.75,60
+SUP0048,Bharat Mfg Co 48,West,14,4.4,100,59353,0.74,45
+SUP0049,Globex Agencies 49,South,14,2.5,50,33596,0.95,15
+SUP0050,Nova Traders 50,East,21,6.9,50,19160,0.89,45
+SUP0051,Prime Industries 51,West,14,2.7,50,53378,0.88,15
+SUP0052,Apex Exports 52,North,10,2.6,50,29892,0.76,30
+SUP0053,Vertex Mfg Co 53,Central,10,2.4,50,24321,0.76,45
+SUP0054,Suntech Agencies 54,Central,45,11.1,500,47956,0.89,45
+SUP0055,Anand Traders 55,Central,30,3.3,2500,25388,0.75,15
+SUP0056,Kavya Industries 56,East,7,2.3,1000,2945,0.88,15
+SUP0057,Metro Exports 57,West,14,2.9,100,57330,0.85,45
+SUP0058,Bharat Mfg Co 58,West,18,6.0,250,8118,0.92,60
+SUP0059,Globex Agencies 59,North,30,6.6,250,52106,0.94,60
+SUP0060,Nova Traders 60,Central,7,2.0,50,24591,0.88,45
+SUP0061,Prime Industries 61,West,14,2.6,2500,39107,0.73,45
+SUP0062,Apex Exports 62,South,30,3.0,500,30369,0.94,60
+SUP0063,Vertex Mfg Co 63,East,21,6.1,50,4098,0.79,30
+SUP0064,Suntech Agencies 64,North,18,2.9,100,36085,0.97,30
+SUP0065,Anand Traders 65,Central,18,6.1,1000,34874,0.79,15
+SUP0066,Kavya Industries 66,East,14,1.8,500,14256,0.73,60
+SUP0067,Metro Exports 67,West,14,3.6,500,56959,0.73,30
+SUP0068,Bharat Mfg Co 68,East,30,6.6,2500,12500,0.88,15
+SUP0069,Globex Agencies 69,West,10,1.4,100,51939,0.81,15
+SUP0070,Nova Traders 70,Central,21,4.7,100,22519,0.76,30
+SUP0071,Prime Industries 71,South,7,1.1,2500,39925,0.91,45
+SUP0072,Apex Exports 72,Central,14,2.6,1000,22802,0.87,30
+SUP0073,Vertex Mfg Co 73,South,10,1.0,250,46378,0.74,60
+SUP0074,Suntech Agencies 74,East,30,8.5,100,31052,0.9,45
+SUP0075,Anand Traders 75,East,21,3.4,50,58133,0.78,60
+SUP0076,Kavya Industries 76,West,14,1.9,500,36980,0.93,30
+SUP0077,Metro Exports 77,South,45,7.8,100,11385,0.89,45
+SUP0078,Bharat Mfg Co 78,West,18,5.1,250,4084,0.87,45
+SUP0079,Globex Agencies 79,East,14,1.6,500,49226,0.88,15
+SUP0080,Nova Traders 80,West,7,1.7,2500,22727,0.87,30

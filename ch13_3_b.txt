@@ -1,0 +1,7 @@
+I checked theft-suspected shrink rate by category and found it essentially
+flat (14-16%) across all 12 categories, with no category standing out — even
+though a raw COUNT of theft-flagged rows by category showed Apparel far ahead
+of others (because Apparel has the most SKUs, not because it has a higher
+rate). Given this flat result, what should I check NEXT to find a real shrink
+pattern, if category isn't it — suggest 2-3 other dimensions worth testing
+before concluding shrink is simply uniform and unpredictable.

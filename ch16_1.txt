@@ -1,0 +1,7 @@
+Explain n8n to a retail inventory planner who has used Zapier or Excel macros
+but never a workflow automation tool: what a "node" is, what a "trigger" is
+(e.g. "every day at 8 AM" or "when a new row appears"), and walk through one
+simple example end to end — checking inventory levels every morning and
+sending a Slack message if any A-class SKU is low — naming each node in the
+chain (Trigger -> Read Data -> Filter -> Send Message) without writing any
+actual n8n JSON yet.

@@ -1,0 +1,5 @@
+I'm a retail inventory planner. I have a CSV with columns store_id, sku_id,
+on_hand_units, min_stock_units, max_stock_units. Without writing code, tell me
+step by step how you would identify which store-SKU combinations need a reorder
+today, and what you'd ask me for if something is ambiguous (e.g. what counts as
+"needs reorder").

@@ -1,0 +1,9 @@
+For a SKU where even a 40% markdown would push its price below unit cost (a
+real example: cost $ 1.40, would-be 40%-off price $ 1.33), list the
+remaining options beyond further markdown: clearance/liquidation channel
+sale, return-to-vendor (where the supplier agreement allows it), and
+write-off. For each, state what data would be needed to decide between them
+(e.g. does this SKU's supplier agreement include an RTV clause, what's the
+liquidation channel's typical recovery rate vs. further markdown, what's the
+write-off's balance-sheet impact) — and note which of these three decisions
+can be made by a Store Manager alone versus needing escalation.

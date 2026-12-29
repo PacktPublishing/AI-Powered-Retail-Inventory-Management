@@ -1,0 +1,509 @@
+invoice_id,supplier_id,raw_invoice_text
+INV-2025-0001,SUP0064,"INVOICE #INV-2025-0001
+Supplier: Suntech Agencies 64 (SUP0064)
+Invoice Date: 26-Mar-2025
+Payment Terms: Net 30 days
+----------------------------------------------------------------
+SKU001125 | Apparel Women Item 1125                  | Qty:   737 | Rate:    21.41 | Amount:   15779.17
+SKU000236 | Grocery Snacks Item 236                  | Qty:   797 | Rate:     3.60 | Amount:    2869.20
+SKU000586 | Personal Care Item 586                   | Qty:   541 | Rate:     6.42 | Amount:    3473.22
+SKU001470 | Apparel Kids Item 1470                   | Qty:   367 | Rate:    11.05 | Amount:    4055.35
+SKU002067 | Home Decor Item 2067                     | Qty:   294 | Rate:    20.52 | Amount:    6032.88
+----------------------------------------------------------------
+TOTAL AMOUNT: 32209.82
+"
+INV-2025-0002,SUP0026,"INVOICE #INV-2025-0002
+Supplier: Kavya Industries 26 (SUP0026)
+Invoice Date: 11-Oct-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU000276 | Grocery Snacks Item 276                  | Qty:   412 | Rate:     4.96 | Amount:    2043.52
+SKU000598 | Personal Care Item 598                   | Qty:   245 | Rate:     5.64 | Amount:    1381.80
+SKU001098 | Apparel Women Item 1098                  | Qty:   182 | Rate:    35.93 | Amount:    6539.26
+----------------------------------------------------------------
+TOTAL AMOUNT: 9964.58
+"
+INV-2025-0003,SUP0062,"INVOICE #INV-2025-0003
+Supplier: Apex Exports 62 (SUP0062)
+Invoice Date: 11-Mar-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU000707 | Home Care Item 707                       | Qty:   299 | Rate:     4.38 | Amount:    1309.62
+SKU001302 | Apparel Women Item 1302                  | Qty:   598 | Rate:    21.69 | Amount:   12970.62
+SKU001773 | Electronics Accessories Item 1773        | Qty:   208 | Rate:    14.17 | Amount:    2947.36
+----------------------------------------------------------------
+TOTAL AMOUNT: 17227.6
+"
+INV-2025-0004,SUP0077,"INVOICE #INV-2025-0004
+Supplier: Metro Exports 77 (SUP0077)
+Invoice Date: 20-Mar-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU000820 | Home Care Item 820                       | Qty:   631 | Rate:     7.63 | Amount:    4814.53
+SKU000504 | Personal Care Item 504                   | Qty:   732 | Rate:     3.85 | Amount:    2818.20
+SKU000917 | Apparel Men Item 917                     | Qty:   469 | Rate:    13.65 | Amount:    6401.85
+SKU000810 | Home Care Item 810                       | Qty:   267 | Rate:     6.91 | Amount:    1844.97
+SKU000900 | Apparel Men Item 900                     | Qty:   413 | Rate:    13.59 | Amount:    5612.67
+SKU001373 | Apparel Women Item 1373                  | Qty:   644 | Rate:    23.11 | Amount:   14882.84
+----------------------------------------------------------------
+TOTAL AMOUNT: 36375.06
+"
+INV-2025-0005,SUP0041,"INVOICE #INV-2025-0005
+Supplier: Prime Industries 41 (SUP0041)
+Invoice Date: 22-Jul-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU000911 | Apparel Men Item 911                     | Qty:   331 | Rate:    23.16 | Amount:    7665.96
+SKU001019 | Apparel Men Item 1019                    | Qty:   235 | Rate:     5.02 | Amount:    1179.70
+SKU000669 | Personal Care Item 669                   | Qty:   152 | Rate:     8.24 | Amount:    1252.48
+SKU000747 | Home Care Item 747                       | Qty:   238 | Rate:     8.51 | Amount:    2025.38
+----------------------------------------------------------------
+TOTAL AMOUNT: 12123.52
+"
+INV-2025-0006,SUP0030,"INVOICE #INV-2025-0006
+Supplier: Nova Traders 30 (SUP0030)
+Invoice Date: 04-Mar-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU001534 | Apparel Kids Item 1534                   | Qty:   535 | Rate:    10.69 | Amount:    5719.15
+SKU001202 | Apparel Women Item 1202                  | Qty:   224 | Rate:    15.65 | Amount:    3505.60
+SKU001318 | Apparel Women Item 1318                  | Qty:   320 | Rate:    26.20 | Amount:    8384.00
+SKU000721 | Home Care Item 721                       | Qty:   695 | Rate:     3.83 | Amount:    2661.85
+----------------------------------------------------------------
+TOTAL AMOUNT: 20270.6
+"
+INV-2025-0007,SUP0063,"INVOICE #INV-2025-0007
+Supplier: Vertex Mfg Co 63 (SUP0063)
+Invoice Date: 13-Apr-2025
+Payment Terms: Net 30 days
+----------------------------------------------------------------
+SKU000513 | Personal Care Item 513                   | Qty:   706 | Rate:     4.30 | Amount:    3035.80
+SKU001700 | Footwear Item 1700                       | Qty:   157 | Rate:    26.75 | Amount:    4199.75
+SKU001843 | Electronics Accessories Item 1843        | Qty:   278 | Rate:    18.70 | Amount:    5198.60
+----------------------------------------------------------------
+TOTAL AMOUNT: 12434.15
+"
+INV-2025-0008,SUP0024,"INVOICE #INV-2025-0008
+Supplier: Suntech Agencies 24 (SUP0024)
+Invoice Date: 19-Jul-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU001708 | Footwear Item 1708                       | Qty:    68 | Rate:    34.92 | Amount:    2374.56
+SKU001628 | Footwear Item 1628                       | Qty:   213 | Rate:    18.65 | Amount:    3972.45
+SKU001048 | Apparel Men Item 1048                    | Qty:    78 | Rate:    22.76 | Amount:    1775.28
+----------------------------------------------------------------
+TOTAL AMOUNT: 8122.29
+"
+INV-2025-0009,SUP0046,"INVOICE #INV-2025-0009
+Supplier: Kavya Industries 46 (SUP0046)
+Invoice Date: 16-Apr-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU001793 | Electronics Accessories Item 1793        | Qty:   194 | Rate:    30.61 | Amount:    5938.34
+SKU000563 | Personal Care Item 563                   | Qty:   333 | Rate:     6.07 | Amount:    2021.31
+SKU001145 | Apparel Women Item 1145                  | Qty:   262 | Rate:    12.00 | Amount:    3144.00
+SKU001725 | Footwear Item 1725                       | Qty:    86 | Rate:    18.73 | Amount:    1610.78
+SKU001720 | Footwear Item 1720                       | Qty:   720 | Rate:    14.25 | Amount:   10260.00
+----------------------------------------------------------------
+TOTAL AMOUNT: 22974.43
+"
+INV-2025-0010,SUP0042,"INVOICE #INV-2025-0010
+Supplier: Apex Exports 42 (SUP0042)
+Invoice Date: 01-Oct-2025
+Payment Terms: Net 30 days
+----------------------------------------------------------------
+SKU002117 | Seasonal Festive Item 2117               | Qty:   269 | Rate:    30.66 | Amount:    8247.54
+SKU002007 | Home Decor Item 2007                     | Qty:   713 | Rate:    11.60 | Amount:    8270.80
+SKU001677 | Footwear Item 1677                       | Qty:   164 | Rate:    29.25 | Amount:    4797.00
+SKU000633 | Personal Care Item 633                   | Qty:   414 | Rate:     5.59 | Amount:    2314.26
+SKU000650 | Personal Care Item 650                   | Qty:   666 | Rate:     7.44 | Amount:    4955.04
+SKU001542 | Apparel Kids Item 1542                   | Qty:   625 | Rate:    14.43 | Amount:    9018.75
+SKU000889 | Apparel Men Item 889                     | Qty:   297 | Rate:    11.40 | Amount:    3385.80
+----------------------------------------------------------------
+TOTAL AMOUNT: 40989.19
+"
+INV-2025-0011,SUP0039,"INVOICE #INV-2025-0011
+Supplier: Globex Agencies 39 (SUP0039)
+Invoice Date: 15-Jul-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU000953 | Apparel Men Item 953                     | Qty:   294 | Rate:     9.68 | Amount:    2845.92
+SKU000422 | Beverages Item 422                       | Qty:   715 | Rate:     5.61 | Amount:    4011.15
+SKU002032 | Home Decor Item 2032                     | Qty:   563 | Rate:    16.83 | Amount:    9475.29
+SKU001215 | Apparel Women Item 1215                  | Qty:   753 | Rate:    14.31 | Amount:   10775.43
+SKU000240 | Grocery Snacks Item 240                  | Qty:   693 | Rate:     1.49 | Amount:    1032.57
+SKU000414 | Beverages Item 414                       | Qty:   350 | Rate:     3.36 | Amount:    1176.00
+----------------------------------------------------------------
+TOTAL AMOUNT: 29316.36
+"
+INV-2025-0012,SUP0057,"INVOICE #INV-2025-0012
+Supplier: Metro Exports 57 (SUP0057)
+Invoice Date: 29-Aug-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU001855 | Electronics Accessories Item 1855        | Qty:   504 | Rate:    22.14 | Amount:   11158.56
+SKU001401 | Apparel Kids Item 1401                   | Qty:   603 | Rate:     8.59 | Amount:    5179.77
+SKU000600 | Personal Care Item 600                   | Qty:   223 | Rate:     5.90 | Amount:    1315.70
+----------------------------------------------------------------
+TOTAL AMOUNT: 17654.03
+"
+INV-2025-0013,SUP0060,"INVOICE #INV-2025-0013
+Supplier: Nova Traders 60 (SUP0060)
+Invoice Date: 02-Feb-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU001167 | Apparel Women Item 1167                  | Qty:   551 | Rate:    23.63 | Amount:   13020.13
+SKU000440 | Beverages Item 440                       | Qty:   799 | Rate:     5.12 | Amount:    4090.88
+SKU000134 | Grocery Snacks Item 134                  | Qty:   295 | Rate:     6.31 | Amount:    1861.45
+SKU000355 | Beverages Item 355                       | Qty:    61 | Rate:     5.21 | Amount:     317.81
+SKU002109 | Seasonal Festive Item 2109               | Qty:   704 | Rate:    11.33 | Amount:    7976.32
+----------------------------------------------------------------
+TOTAL AMOUNT: 27266.59
+"
+INV-2025-0014,SUP0039,"INVOICE #INV-2025-0014
+Supplier: Globex Agencies 39 (SUP0039)
+Invoice Date: 20-May-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU001017 | Apparel Men Item 1017                    | Qty:   369 | Rate:    11.57 | Amount:    4269.33
+SKU000031 | Grocery Staples Item 31                  | Qty:   320 | Rate:     1.25 | Amount:     400.00
+SKU002009 | Home Decor Item 2009                     | Qty:   755 | Rate:    14.84 | Amount:   11204.20
+----------------------------------------------------------------
+TOTAL AMOUNT: 15873.53
+"
+INV-2025-0015,SUP0075,"INVOICE #INV-2025-0015
+Supplier: Anand Traders 75 (SUP0075)
+Invoice Date: 15-Jul-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU000845 | Home Care Item 845                       | Qty:   774 | Rate:     5.52 | Amount:    4272.48
+SKU000458 | Beverages Item 458                       | Qty:   487 | Rate:     1.66 | Amount:     808.42
+SKU001219 | Apparel Women Item 1219                  | Qty:   343 | Rate:    27.08 | Amount:    9288.44
+SKU001618 | Footwear Item 1618                       | Qty:   644 | Rate:    35.27 | Amount:   22713.88
+----------------------------------------------------------------
+TOTAL AMOUNT: 37083.22
+"
+INV-2025-0016,SUP0008,"INVOICE #INV-2025-0016
+Supplier: Bharat Mfg Co 8 (SUP0008)
+Invoice Date: 19-Oct-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU000138 | Grocery Snacks Item 138                  | Qty:   334 | Rate:     1.85 | Amount:     617.90
+SKU001792 | Electronics Accessories Item 1792        | Qty:   226 | Rate:    16.53 | Amount:    3735.78
+SKU001347 | Apparel Women Item 1347                  | Qty:   404 | Rate:    16.47 | Amount:    6653.88
+SKU000880 | Apparel Men Item 880                     | Qty:   677 | Rate:    17.18 | Amount:   11630.86
+SKU001342 | Apparel Women Item 1342                  | Qty:   736 | Rate:    15.56 | Amount:   11452.16
+SKU001116 | Apparel Women Item 1116                  | Qty:   109 | Rate:     9.42 | Amount:    1026.78
+SKU000316 | Beverages Item 316                       | Qty:   155 | Rate:     5.25 | Amount:     813.75
+----------------------------------------------------------------
+TOTAL AMOUNT: 35931.11
+"
+INV-2025-0017,SUP0017,"INVOICE #INV-2025-0017
+Supplier: Metro Exports 17 (SUP0017)
+Invoice Date: 02-Apr-2025
+Payment Terms: Net 30 days
+----------------------------------------------------------------
+SKU000067 | Grocery Snacks Item 67                   | Qty:   582 | Rate:     4.93 | Amount:    2869.26
+SKU000333 | Beverages Item 333                       | Qty:   558 | Rate:     1.67 | Amount:     931.86
+SKU000517 | Personal Care Item 517                   | Qty:   270 | Rate:     8.50 | Amount:    2295.00
+----------------------------------------------------------------
+TOTAL AMOUNT: 6096.12
+"
+INV-2025-0018,SUP0049,"INVOICE #INV-2025-0018
+Supplier: Globex Agencies 49 (SUP0049)
+Invoice Date: 06-Apr-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU001625 | Footwear Item 1625                       | Qty:   249 | Rate:    15.82 | Amount:    3939.18
+SKU001178 | Apparel Women Item 1178                  | Qty:   731 | Rate:     8.28 | Amount:    6052.68
+SKU001986 | Home Decor Item 1986                     | Qty:   381 | Rate:    22.81 | Amount:    8690.61
+SKU001957 | Home Decor Item 1957                     | Qty:   529 | Rate:     6.36 | Amount:    3364.44
+SKU000685 | Home Care Item 685                       | Qty:   164 | Rate:     9.33 | Amount:    1530.12
+SKU001156 | Apparel Women Item 1156                  | Qty:   607 | Rate:    24.12 | Amount:   14640.84
+----------------------------------------------------------------
+TOTAL AMOUNT: 38217.87
+"
+INV-2025-0019,SUP0059,"INVOICE #INV-2025-0019
+Supplier: Globex Agencies 59 (SUP0059)
+Invoice Date: 19-Mar-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU001698 | Footwear Item 1698                       | Qty:   397 | Rate:    22.68 | Amount:    9003.96
+SKU000438 | Beverages Item 438                       | Qty:   154 | Rate:     3.23 | Amount:     497.42
+SKU000774 | Home Care Item 774                       | Qty:   664 | Rate:     7.07 | Amount:    4694.48
+SKU002058 | Home Decor Item 2058                     | Qty:   774 | Rate:     6.07 | Amount:    4698.18
+----------------------------------------------------------------
+TOTAL AMOUNT: 18894.04
+"
+INV-2025-0020,SUP0024,"INVOICE #INV-2025-0020
+Supplier: Suntech Agencies 24 (SUP0024)
+Invoice Date: 28-Apr-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU002139 | Seasonal Festive Item 2139               | Qty:   512 | Rate:    11.30 | Amount:    5785.60
+SKU000472 | Beverages Item 472                       | Qty:   267 | Rate:     7.10 | Amount:    1895.70
+SKU000355 | Beverages Item 355                       | Qty:   142 | Rate:     5.21 | Amount:     739.82
+SKU000910 | Apparel Men Item 910                     | Qty:   671 | Rate:    12.39 | Amount:    8313.69
+----------------------------------------------------------------
+TOTAL AMOUNT: 16734.81
+"
+INV-2025-0021,SUP0004,"INVOICE #INV-2025-0021
+Supplier: Suntech Agencies 4 (SUP0004)
+Invoice Date: 09-Oct-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU001079 | Apparel Men Item 1079                    | Qty:   794 | Rate:    11.34 | Amount:    9003.96
+SKU000460 | Beverages Item 460                       | Qty:   105 | Rate:     7.35 | Amount:     771.75
+SKU001745 | Electronics Accessories Item 1745        | Qty:   138 | Rate:    16.89 | Amount:    2330.82
+SKU001852 | Electronics Accessories Item 1852        | Qty:   742 | Rate:    11.16 | Amount:    8280.72
+SKU001549 | Apparel Kids Item 1549                   | Qty:   598 | Rate:    11.79 | Amount:    7050.42
+SKU001998 | Home Decor Item 1998                     | Qty:   160 | Rate:    10.89 | Amount:    1742.40
+----------------------------------------------------------------
+TOTAL AMOUNT: 29180.07
+"
+INV-2025-0022,SUP0029,"INVOICE #INV-2025-0022
+Supplier: Globex Agencies 29 (SUP0029)
+Invoice Date: 03-May-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU000826 | Home Care Item 826                       | Qty:   510 | Rate:     7.41 | Amount:    3779.10
+SKU002040 | Home Decor Item 2040                     | Qty:   752 | Rate:     9.56 | Amount:    7189.12
+SKU002013 | Home Decor Item 2013                     | Qty:   464 | Rate:    12.98 | Amount:    6022.72
+SKU001576 | Footwear Item 1576                       | Qty:   232 | Rate:    12.34 | Amount:    2862.88
+SKU002197 | Seasonal Festive Item 2197               | Qty:   323 | Rate:     5.03 | Amount:    1624.69
+----------------------------------------------------------------
+TOTAL AMOUNT: 21478.51
+"
+INV-2025-0023,SUP0018,"INVOICE #INV-2025-0023
+Supplier: Bharat Mfg Co 18 (SUP0018)
+Invoice Date: 23-Oct-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU000810 | Home Care Item 810                       | Qty:   185 | Rate:     6.91 | Amount:    1278.35
+SKU000404 | Beverages Item 404                       | Qty:   169 | Rate:     6.17 | Amount:    1042.73
+SKU000305 | Grocery Snacks Item 305                  | Qty:   481 | Rate:     5.08 | Amount:    2443.48
+SKU001744 | Electronics Accessories Item 1744        | Qty:   709 | Rate:    15.80 | Amount:   11202.20
+SKU000867 | Apparel Men Item 867                     | Qty:   608 | Rate:    11.82 | Amount:    7186.56
+SKU001210 | Apparel Women Item 1210                  | Qty:   722 | Rate:    18.34 | Amount:   13241.48
+----------------------------------------------------------------
+TOTAL AMOUNT: 36394.8
+"
+INV-2025-0024,SUP0040,"INVOICE #INV-2025-0024
+Supplier: Nova Traders 40 (SUP0040)
+Invoice Date: 05-Jan-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU000731 | Home Care Item 731                       | Qty:   138 | Rate:     4.02 | Amount:     554.76
+SKU000511 | Personal Care Item 511                   | Qty:   318 | Rate:     4.99 | Amount:    1586.82
+SKU000542 | Personal Care Item 542                   | Qty:   202 | Rate:     2.87 | Amount:     579.74
+SKU000053 | Grocery Staples Item 53                  | Qty:   356 | Rate:     0.37 | Amount:     131.72
+SKU000044 | Grocery Staples Item 44                  | Qty:   412 | Rate:     0.64 | Amount:     263.68
+SKU000052 | Grocery Staples Item 52                  | Qty:   540 | Rate:     0.76 | Amount:     410.40
+----------------------------------------------------------------
+TOTAL AMOUNT: 3527.12
+"
+INV-2025-0025,SUP0055,"INVOICE #INV-2025-0025
+Supplier: Anand Traders 55 (SUP0055)
+Invoice Date: 16-May-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU001616 | Footwear Item 1616                       | Qty:    83 | Rate:    21.94 | Amount:    1821.02
+SKU000605 | Personal Care Item 605                   | Qty:   154 | Rate:    12.21 | Amount:    1880.34
+SKU001045 | Apparel Men Item 1045                    | Qty:   519 | Rate:    33.79 | Amount:   17537.01
+----------------------------------------------------------------
+TOTAL AMOUNT: 21238.37
+"
+INV-2025-0026,SUP0005,"INVOICE #INV-2025-0026
+Supplier: Anand Traders 5 (SUP0005)
+Invoice Date: 07-Sep-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU002199 | Seasonal Festive Item 2199               | Qty:   619 | Rate:     8.72 | Amount:    5397.68
+SKU000432 | Beverages Item 432                       | Qty:   149 | Rate:     5.26 | Amount:     783.74
+SKU002036 | Home Decor Item 2036                     | Qty:   559 | Rate:    10.36 | Amount:    5791.24
+----------------------------------------------------------------
+TOTAL AMOUNT: 11972.66
+"
+INV-2025-0027,SUP0045,"INVOICE #INV-2025-0027
+Supplier: Anand Traders 45 (SUP0045)
+Invoice Date: 28-Sep-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU001691 | Footwear Item 1691                       | Qty:   515 | Rate:    27.89 | Amount:   14363.35
+SKU000076 | Grocery Snacks Item 76                   | Qty:   145 | Rate:     5.35 | Amount:     775.75
+SKU000107 | Grocery Snacks Item 107                  | Qty:   611 | Rate:     3.96 | Amount:    2419.56
+SKU001679 | Footwear Item 1679                       | Qty:   673 | Rate:    13.87 | Amount:    9334.51
+SKU001672 | Footwear Item 1672                       | Qty:    52 | Rate:    11.18 | Amount:     581.36
+SKU002181 | Seasonal Festive Item 2181               | Qty:   369 | Rate:    11.46 | Amount:    4228.74
+----------------------------------------------------------------
+TOTAL AMOUNT: 31703.27
+"
+INV-2025-0028,SUP0028,"INVOICE #INV-2025-0028
+Supplier: Bharat Mfg Co 28 (SUP0028)
+Invoice Date: 23-Jan-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU000877 | Apparel Men Item 877                     | Qty:   208 | Rate:    17.65 | Amount:    3671.20
+SKU000875 | Apparel Men Item 875                     | Qty:    97 | Rate:    13.57 | Amount:    1316.29
+SKU001954 | Home Decor Item 1954                     | Qty:   532 | Rate:    13.36 | Amount:    7107.52
+----------------------------------------------------------------
+TOTAL AMOUNT: 12095.01
+"
+INV-2025-0029,SUP0008,"INVOICE #INV-2025-0029
+Supplier: Bharat Mfg Co 8 (SUP0008)
+Invoice Date: 20-Oct-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU001852 | Electronics Accessories Item 1852        | Qty:   514 | Rate:    11.16 | Amount:    5736.24
+SKU000227 | Grocery Snacks Item 227                  | Qty:   436 | Rate:     3.66 | Amount:    1595.76
+SKU002013 | Home Decor Item 2013                     | Qty:   230 | Rate:    12.98 | Amount:    2985.40
+SKU002157 | Seasonal Festive Item 2157               | Qty:   567 | Rate:     4.99 | Amount:    2829.33
+SKU000187 | Grocery Snacks Item 187                  | Qty:   761 | Rate:     2.94 | Amount:    2237.34
+SKU000318 | Beverages Item 318                       | Qty:   570 | Rate:     5.36 | Amount:    3055.20
+SKU000931 | Apparel Men Item 931                     | Qty:   387 | Rate:    15.92 | Amount:    6161.04
+----------------------------------------------------------------
+TOTAL AMOUNT: 24600.31
+"
+INV-2025-0030,SUP0031,"INVOICE #INV-2025-0030
+Supplier: Prime Industries 31 (SUP0031)
+Invoice Date: 16-Oct-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU000904 | Apparel Men Item 904                     | Qty:   317 | Rate:    10.82 | Amount:    3429.94
+SKU000645 | Personal Care Item 645                   | Qty:   334 | Rate:     7.58 | Amount:    2531.72
+SKU000418 | Beverages Item 418                       | Qty:   441 | Rate:     6.62 | Amount:    2919.42
+SKU001731 | Electronics Accessories Item 1731        | Qty:   250 | Rate:    14.93 | Amount:    3732.50
+----------------------------------------------------------------
+TOTAL AMOUNT: 12613.58
+"
+INV-2025-0031,SUP0080,"INVOICE #INV-2025-0031
+Supplier: Nova Traders 80 (SUP0080)
+Invoice Date: 01-Jun-2025
+Payment Terms: Net 30 days
+----------------------------------------------------------------
+SKU001531 | Apparel Kids Item 1531                   | Qty:   357 | Rate:     7.24 | Amount:    2584.68
+SKU000688 | Home Care Item 688                       | Qty:    88 | Rate:     5.22 | Amount:     459.36
+SKU000542 | Personal Care Item 542                   | Qty:   784 | Rate:     2.87 | Amount:    2250.08
+----------------------------------------------------------------
+TOTAL AMOUNT: 5294.12
+"
+INV-2025-0032,SUP0022,"INVOICE #INV-2025-0032
+Supplier: Apex Exports 22 (SUP0022)
+Invoice Date: 01-Sep-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU002073 | Seasonal Festive Item 2073               | Qty:   658 | Rate:     9.63 | Amount:    6336.54
+SKU001645 | Footwear Item 1645                       | Qty:   259 | Rate:    14.93 | Amount:    3866.87
+SKU001968 | Home Decor Item 1968                     | Qty:   674 | Rate:    13.24 | Amount:    8923.76
+----------------------------------------------------------------
+TOTAL AMOUNT: 19127.17
+"
+INV-2025-0033,SUP0003,"INVOICE #INV-2025-0033
+Supplier: Vertex Mfg Co 3 (SUP0003)
+Invoice Date: 03-Jan-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU001442 | Apparel Kids Item 1442                   | Qty:   219 | Rate:    17.34 | Amount:    3797.46
+SKU000978 | Apparel Men Item 978                     | Qty:    62 | Rate:     7.52 | Amount:     466.24
+SKU001559 | Apparel Kids Item 1559                   | Qty:   473 | Rate:    15.38 | Amount:    7274.74
+SKU000985 | Apparel Men Item 985                     | Qty:   405 | Rate:    12.42 | Amount:    5030.10
+SKU000913 | Apparel Men Item 913                     | Qty:   505 | Rate:    13.51 | Amount:    6822.55
+SKU000657 | Personal Care Item 657                   | Qty:   667 | Rate:     5.37 | Amount:    3581.79
+----------------------------------------------------------------
+TOTAL AMOUNT: 26972.88
+"
+INV-2025-0034,SUP0045,"INVOICE #INV-2025-0034
+Supplier: Anand Traders 45 (SUP0045)
+Invoice Date: 21-May-2025
+Payment Terms: Net 15 days
+----------------------------------------------------------------
+SKU000847 | Home Care Item 847                       | Qty:   488 | Rate:     5.61 | Amount:    2737.68
+SKU000111 | Grocery Snacks Item 111                  | Qty:   777 | Rate:     4.24 | Amount:    3294.48
+SKU001373 | Apparel Women Item 1373                  | Qty:   630 | Rate:    23.11 | Amount:   14559.30
+----------------------------------------------------------------
+TOTAL AMOUNT: 20591.46
+"
+INV-2025-0035,SUP0047,"INVOICE #INV-2025-0035
+Supplier: Metro Exports 47 (SUP0047)
+Invoice Date: 17-Aug-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU001013 | Apparel Men Item 1013                    | Qty:   287 | Rate:    26.10 | Amount:    7490.70
+SKU000287 | Grocery Snacks Item 287                  | Qty:   764 | Rate:     2.52 | Amount:    1925.28
+SKU002131 | Seasonal Festive Item 2131               | Qty:   552 | Rate:     5.92 | Amount:    3267.84
+SKU002016 | Home Decor Item 2016                     | Qty:   153 | Rate:    20.05 | Amount:    3067.65
+SKU002110 | Seasonal Festive Item 2110               | Qty:   643 | Rate:     4.40 | Amount:    2829.20
+SKU000628 | Personal Care Item 628                   | Qty:   569 | Rate:     6.46 | Amount:    3675.74
+----------------------------------------------------------------
+TOTAL AMOUNT: 22256.41
+"
+INV-2025-0036,SUP0003,"INVOICE #INV-2025-0036
+Supplier: Vertex Mfg Co 3 (SUP0003)
+Invoice Date: 31-May-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU001548 | Apparel Kids Item 1548                   | Qty:   216 | Rate:     9.38 | Amount:    2026.08
+SKU000613 | Personal Care Item 613                   | Qty:   131 | Rate:     7.91 | Amount:    1036.21
+SKU000417 | Beverages Item 417                       | Qty:   417 | Rate:     3.56 | Amount:    1484.52
+SKU000570 | Personal Care Item 570                   | Qty:   753 | Rate:     5.86 | Amount:    4412.58
+SKU001997 | Home Decor Item 1997                     | Qty:   444 | Rate:    17.62 | Amount:    7823.28
+SKU002036 | Home Decor Item 2036                     | Qty:   276 | Rate:    10.36 | Amount:    2859.36
+SKU000384 | Beverages Item 384                       | Qty:   426 | Rate:     2.98 | Amount:    1269.48
+----------------------------------------------------------------
+TOTAL AMOUNT: 20911.51
+"
+INV-2025-0037,SUP0039,"INVOICE #INV-2025-0037
+Supplier: Globex Agencies 39 (SUP0039)
+Invoice Date: 23-Aug-2025
+Payment Terms: Net 60 days
+----------------------------------------------------------------
+SKU000978 | Apparel Men Item 978                     | Qty:    51 | Rate:     7.52 | Amount:     383.52
+SKU001919 | Home Decor Item 1919                     | Qty:   443 | Rate:    19.77 | Amount:    8758.11
+SKU001621 | Footwear Item 1621                       | Qty:   445 | Rate:    22.04 | Amount:    9807.80
+SKU001804 | Electronics Accessories Item 1804        | Qty:   474 | Rate:    26.61 | Amount:   12613.14
+SKU000805 | Home Care Item 805                       | Qty:   502 | Rate:     4.57 | Amount:    2294.14
+SKU001561 | Apparel Kids Item 1561                   | Qty:   466 | Rate:     7.01 | Amount:    3266.66
+----------------------------------------------------------------
+TOTAL AMOUNT: 37123.37
+"
+INV-2025-0038,SUP0070,"INVOICE #INV-2025-0038
+Supplier: Nova Traders 70 (SUP0070)
+Invoice Date: 11-Mar-2025
+Payment Terms: Net 30 days
+----------------------------------------------------------------
+SKU000383 | Beverages Item 383                       | Qty:   308 | Rate:     5.15 | Amount:    1586.20
+SKU000037 | Grocery Staples Item 37                  | Qty:   683 | Rate:     1.09 | Amount:     744.47
+SKU001708 | Footwear Item 1708                       | Qty:   353 | Rate:    34.92 | Amount:   12326.76
+SKU000854 | Apparel Men Item 854                     | Qty:   504 | Rate:    16.39 | Amount:    8260.56
+SKU001544 | Apparel Kids Item 1544                   | Qty:   549 | Rate:    19.78 | Amount:   10859.22
+----------------------------------------------------------------
+TOTAL AMOUNT: 33777.21
+"
+INV-2025-0039,SUP0048,"INVOICE #INV-2025-0039
+Supplier: Bharat Mfg Co 48 (SUP0048)
+Invoice Date: 14-Jun-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU001740 | Electronics Accessories Item 1740        | Qty:   392 | Rate:    11.98 | Amount:    4696.16
+SKU001298 | Apparel Women Item 1298                  | Qty:   329 | Rate:    11.86 | Amount:    3901.94
+SKU000048 | Grocery Staples Item 48                  | Qty:   613 | Rate:     1.26 | Amount:     772.38
+SKU001125 | Apparel Women Item 1125                  | Qty:    93 | Rate:    21.41 | Amount:    1991.13
+SKU001782 | Electronics Accessories Item 1782        | Qty:   534 | Rate:    28.27 | Amount:   15096.18
+----------------------------------------------------------------
+TOTAL AMOUNT: 26457.79
+"
+INV-2025-0040,SUP0018,"INVOICE #INV-2025-0040
+Supplier: Bharat Mfg Co 18 (SUP0018)
+Invoice Date: 10-Jan-2025
+Payment Terms: Net 45 days
+----------------------------------------------------------------
+SKU002173 | Seasonal Festive Item 2173               | Qty:   519 | Rate:     4.47 | Amount:    2319.93
+SKU000454 | Beverages Item 454                       | Qty:   317 | Rate:     2.81 | Amount:     890.77
+SKU001846 | Electronics Accessories Item 1846        | Qty:   664 | Rate:    11.21 | Amount:    7443.44
+SKU000562 | Personal Care Item 562                   | Qty:   273 | Rate:    13.09 | Amount:    3573.57
+SKU002104 | Seasonal Festive Item 2104               | Qty:   446 | Rate:     8.00 | Amount:    3568.00
+SKU000501 | Personal Care Item 501                   | Qty:   694 | Rate:    10.04 | Amount:    6967.76
+SKU000917 | Apparel Men Item 917                     | Qty:   514 | Rate:    13.65 | Amount:    7016.10
+----------------------------------------------------------------
+TOTAL AMOUNT: 31779.57
+"

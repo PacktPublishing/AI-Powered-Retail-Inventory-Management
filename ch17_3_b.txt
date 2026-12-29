@@ -1,0 +1,9 @@
+Here is Brightway's internal item_master schema (fields: sku_id,
+sku_description, department, category, subcategory, brand, uom, case_pack,
+unit_cost, unit_retail_price, launch_date). For each of these four systems —
+Shopify (product export), SAP (material master), Zoho Inventory (item
+export), Tally (stock item ledger) — draft a mapping table showing which of
+THEIR standard field names corresponds to each of Brightway's fields, and
+flag any Brightway field that has NO natural equivalent in that system (a
+genuine gap requiring a custom field), rather than forcing a mapping that
+doesn't really fit.
